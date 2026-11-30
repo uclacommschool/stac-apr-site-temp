@@ -279,3 +279,12 @@ main.content .quarto-float-caption {
   color: #212529;
   font-weight: 600;
 }
+
+/* Short note under a figure (e.g., Figure 1 on Understanding Improvements) */
+.fig-note {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.875rem;
+  color: #5F6973;
+  margin: -0.5rem 0 1.25rem;
+}
