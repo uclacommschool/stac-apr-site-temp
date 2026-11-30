@@ -272,3 +272,10 @@ main.content .column-margin h3,
 main.content .column-margin h4 {
   color: #000000;
 }
+
+/* Figure and table titles (Quarto captions): darker and semi-bold */
+main.content figcaption,
+main.content .quarto-float-caption {
+  color: #212529;
+  font-weight: 600;
+}
