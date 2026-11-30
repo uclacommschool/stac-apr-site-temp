@@ -231,13 +231,81 @@ Figure&nbsp;1. LEA self-assessments across all five CBSs and all four cohorts in
 <p>As part of the APR self-assessment process, LEAs identify the sources of evidence they use to assess their phase of implementation across each of the five Capacity-Building Strategies. These data offer insights into how LEAs document their progress and draw on evidence to reflect on their implementation of the community schools strategy.</p>
 <p>LEAs reported drawing on a range of evidence to assess their progress. Surveys (91.9%) and meeting minutes (89.8%) were frequently used to assess Shared Commitment, Understanding, and Priorities, while meeting minutes (91.8%) and student and family interviews (68.8%) informed assessments of Collaborative Leadership. Job descriptions (85.2%) and professional learning (80.9%) were frequently referenced when assessing Sustaining Staff and Resources, and partnership agreements (90.5%) were the most frequently identified source of evidence for Strategic Community Partnerships.</p>
 <p>There is an opportunity to expand the types of evidence LEAs use to assess their progress. While LEAs frequently referenced school climate surveys (86.2%) and attendance and engagement data (80.2%) to assess Community-Based Learning, considerably fewer drew on performance assessments (22.3%) or exhibition rubrics and student portfolios (15.9%). Similarly, only 36.0% referenced long-term funding plans when assessing sustainability, and only 33.1% referenced impact summaries when assessing strategic partnerships. These findings highlight an opportunity to complement evidence of the structures and practices established to support implementation with evidence of their sustainability and how they are shaping the experiences and outcomes of students and families.</p>
-<div id="fig-lea-evidence" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Bar charts of the evidence sources LEAs used to assess their phase of growth for each of the five Capacity-Building Strategies, showing the number and percent of responding LEAs selecting each source.">
+<div id="fig-lea-evidence" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-lea-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2. Evidence used to judge CBS growth phases
+Figure&nbsp;2. Selected evidence used to judge CBS growth phases
 </figcaption>
 <div aria-describedby="fig-lea-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="..\images/capacity-building-strategies/LEA_CBS_evidence.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Bar charts of the evidence sources LEAs used to assess their phase of growth for each of the five Capacity-Building Strategies, showing the number and percent of responding LEAs selecting each source.">
+<style>
+/* Figure 2 (LEA evidence by strategy): HTML version of Dandan's charts */
+.ev-chart { color: #263238; margin: 0.5rem 0 0.25rem; }
+.ev-select { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; margin-bottom: 12px; flex-wrap: wrap; }
+.ev-select select { max-width: 100%; padding: 4px 8px; border: 1px solid #ced4da; border-radius: 4px; font-size: 0.9rem; }
+.ev-kicker { font-size: 0.78rem; color: #52616a; margin: 0; }
+.ev-title { font-weight: 700; font-size: 1rem; margin: 2px 0 10px; }
+.ev-row, .ev-axis { display: grid; grid-template-columns: minmax(160px, 42%) 1fr; gap: 12px; align-items: center; }
+.ev-row { margin: 7px 0; }
+.ev-label { text-align: right; font-size: 0.85rem; line-height: 1.25; }
+.ev-area { position: relative; height: 22px; }
+.ev-plot { position: absolute; top: 0; bottom: 0; left: 0; right: 115px;
+  background: linear-gradient(to right, #dde4e8 1px, transparent 1px) 0 0 / 25% 100%;
+  border-right: 1px solid #dde4e8; }
+.ev-bar { position: absolute; left: 0; top: 2px; bottom: 2px; background: #2774AE; }
+.ev-val { position: absolute; top: 50%; transform: translateY(-50%); margin-left: 6px; font-size: 0.8rem; white-space: nowrap; }
+.ev-ticks { position: relative; height: 16px; margin-right: 115px; font-size: 0.75rem; color: #52616a; }
+.ev-ticks span { position: absolute; transform: translateX(-50%); }
+.ev-axis-title { text-align: center; font-size: 0.8rem; margin-right: 115px; margin-top: 2px; }
+.ev-note { font-size: 0.75rem; color: #52616a; margin-top: 10px; line-height: 1.4; }
+@media (max-width: 575.98px) {
+  .ev-row, .ev-axis { grid-template-columns: 1fr; gap: 2px; }
+  .ev-label { text-align: left; }
+  .ev-axis > :first-child { display: none; }
+}
+</style>
+<div class="ev-chart">
+  <label class="ev-select">CBS Strategy:
+    <select id="ev-strategy" aria-controls="ev-body">
+      <option value="0">Shared Commitment, Understanding and Priorities</option>
+      <option value="1">Centering Community-Based Learning</option>
+      <option value="2">Collaborative Leadership</option>
+      <option value="3">Sustaining Staff and Resources</option>
+      <option value="4">Strategic Community Partnerships</option>
+    </select>
+  </label>
+  <p class="ev-kicker">2025–26 LEA APR | Evidence referenced by LEAs</p>
+  <div id="ev-body" aria-live="polite"></div>
+  <div class="ev-axis">
+    <div></div>
+    <div>
+      <div class="ev-ticks"><span style="left:0%">0%</span><span style="left:25%">25%</span><span style="left:50%">50%</span><span style="left:75%">75%</span><span style="left:100%">100%</span></div>
+      <div class="ev-axis-title">Percent of responding LEAs</div>
+    </div>
+  </div>
+  <p class="ev-note">Source: 2025–26 LEA APR. These items were asked of multi-school LEAs (284 eligible). Bars show the number and percentage selecting each option among LEAs answering that item (n = 282–284). Multiple selections were allowed; percentages do not sum to 100%. All options are shown in descending order within each strategy. Selections identify evidence LEAs reported referencing; they do not establish the quality of that evidence. Other denotes the write-in option. LCAP = Local Control and Accountability Plan; SPSA = School Plan for Student Achievement; MTSS = Multi-Tiered System of Supports.</p>
+</div>
+<script>
+(function () {
+  const DATA = [{"s": "Shared Commitment, Understanding and Priorities", "n": 283, "items": [["Surveys", 260, 91.9], ["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 254, 89.8], ["Needs and assets assessment tools or participation rates", 209, 73.9], ["Outreach materials", 202, 71.4], ["Interview or focus group data from school staff", 200, 70.7], ["Interview or focus group data from students and/or families", 196, 69.3], ["Baseline data dashboard or data snapshot showing initial metrics tied to priorities", 151, 53.4], ["LCAP alignment crosswalk showing integration", 136, 48.1], ["Capacity-Building Strategies Self-Assessment Tool", 130, 45.9], ["Findings report and presentation materials from the needs and assets assessment (slides and summaries shared publicly)", 115, 40.6], ["Protocols used to create a shared vision or graphic representation of the vision", 87, 30.7], ["Other evidence (write-in option)", 51, 18.0]]}, {"s": "Centering Community-Based Learning", "n": 283, "items": [["School climate surveys", 244, 86.2], ["Family and community engagement or attendance", 241, 85.2], ["Student engagement or attendance rates", 227, 80.2], ["Professional development or training sessions", 208, 73.5], ["Needs and assets assessment results", 195, 68.9], ["Community learning tours and/or home visits", 140, 49.5], ["Capacity-Building Strategies Self-Assessment Tool", 120, 42.4], ["Unit plans or lesson plans", 107, 37.8], ["Family or community feedback forms on learning exhibitions or showcases (evidence of reciprocity)", 70, 24.7], ["Site-specific framework for community-based teaching that elevates community assets", 64, 22.6], ["Performance assessments highlighting classroom–community connections", 63, 22.3], ["Other evidence (write-in option)", 47, 16.6], ["Student exhibition rubrics or portfolios showing authentic assessments tied to community-based learning", 45, 15.9]]}, {"s": "Collaborative Leadership", "n": 282, "items": [["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 259, 91.8], ["Survey data", 221, 78.4], ["Team workplans and agendas", 207, 73.4], ["Direct input from school staff through interviews or focus groups", 202, 71.6], ["Direct input from students and/or families through interviews or focus groups", 194, 68.8], ["Planning documents", 190, 67.4], ["Guiding documents, vision statements, or decision-making protocols", 174, 61.7], ["Formal agreements", 142, 50.4], ["Team mapping", 127, 45.0], ["Engagement with policymakers or external partners (e.g., local government or advocacy groups)", 125, 44.3], ["Capacity-Building Strategies Self-Assessment Tool", 123, 43.6], ["Committee by-laws", 78, 27.7], ["Other evidence (write-in option)", 46, 16.3]]}, {"s": "Sustaining Staff and Resources", "n": 283, "items": [["Community school-aligned job descriptions", 241, 85.2], ["Professional development or training sessions", 229, 80.9], ["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 228, 80.6], ["Teacher and staff surveys (e.g., school climate surveys)", 217, 76.7], ["Processes for budget transparency", 190, 67.1], ["Roles and responsibilities document with a process for ongoing revision", 189, 66.8], ["Professional learning calendar and participation records specific to community school practices", 132, 46.6], ["Capacity-Building Strategies Self-Assessment Tool", 122, 43.1], ["Cross-plan alignment chart showing how the community school plan integrates into SPSA, MTSS, and LCAP", 115, 40.6], ["Data on staff/teacher retention or vacancy rates", 103, 36.4], ["Long-term funding plan or sustainability roadmap developed with the LEA", 102, 36.0], ["Staff visioning documents (e.g., graphic representations or design protocols)", 98, 34.6], ["Other evidence (write-in option)", 39, 13.8]]}, {"s": "Strategic Community Partnerships", "n": 284, "items": [["Contract agreements, memoranda of understanding (MOUs), or service delivery applications", 257, 90.5], ["Partners’ participation in school events", 251, 88.4], ["School climate surveys", 240, 84.5], ["Feedback from existing service providers and partners", 195, 68.7], ["Increased reports of student and family well-being", 186, 65.5], ["Service utilization rates", 152, 53.5], ["Capacity-Building Strategies Self-Assessment Tool", 119, 41.9], ["Partnership impact summaries or evaluation reports (showing service utilization, outcomes, and satisfaction)", 94, 33.1], ["Partnership evaluations", 86, 30.3], ["Annual partnership reflection reports or improvement plans based on review data", 63, 22.2], ["Other evidence (write-in option)", 40, 14.1]]}];
+  const sel = document.getElementById("ev-strategy");
+  const body = document.getElementById("ev-body");
+  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+  function draw() {
+    const d = DATA[+sel.value];
+    let h = `<p class="ev-title">${esc(d.s)} (n = ${d.n})</p>`;
+    for (const [label, count, pct] of d.items) {
+      h += `<div class="ev-row"><div class="ev-label">${esc(label)}</div>` +
+           `<div class="ev-area"><div class="ev-plot">` +
+           `<div class="ev-bar" style="width:${pct}%"></div>` +
+           `<span class="ev-val" style="left:${pct}%">${count}/${d.n} (${pct.toFixed(1)}%)</span>` +
+           `</div></div></div>`;
+    }
+    body.innerHTML = h;
+  }
+  sel.addEventListener("change", draw);
+  draw();
+})();
+</script>
 </div>
 </figure>
 </div>
