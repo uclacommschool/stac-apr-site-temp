@@ -1,0 +1,584 @@
+---
+title: "School Climate: Understanding Improvements"
+description: "Word frequencies, themes, and patterns in how CCSPP schools describe the school climate improvements they have seen."
+date: last-modified
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    fig-align: center
+    fig-cap-location: top
+    tbl-cap-location: top
+    include-in-header:
+      text: |
+        <style>
+          .quote-source { font-size: 0.85em; opacity: 0.75; }
+          .methods-small { font-size: 0.875rem; }
+        </style>
+crossref:
+  title-delim: "."
+execute:
+  echo: false
+  warning: false
+  message: false
+aliases:
+  - school-climate-qual.html
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+# ---- Settings ---------------------------------------------------------------
+drop_duplicates <- FALSE   # TRUE = keep one copy of identical responses
+
+# DATA: same pipeline as school-climate-reported-improvements.qmd. The shared prep script
+# finds Box Drive, reads APR_2025-2026_0901_deduped.xlsx from
+#   .../APR/APR Analysis/2026/data/cleaned dataset/
+# splits the Qualtrics header rows, cleans names (janitor), and builds `apr`:
+# one row per school with cohort, region, LEA, CDS code, and QID171 recoded.
+# It keeps only schools with a valid cohort, region, and CDS code (n = 2,381).
+# 00-prepare-climate-data.R must sit next to this .qmd.
+source("00-prepare-climate-data.R")
+
+library(tidytext)
+library(wordcloud)
+library(RColorBrewer)
+library(DT)
+library(knitr)
+
+set.seed(172)
+blue <- "#2774AE"
+
+theme_apr <- theme_minimal(base_size = 12) +
+  theme(panel.grid.major.y = element_blank(),
+        panel.grid.minor = element_blank(),
+        plot.title.position = "plot")
+
+pct <- function(x, d = 0) paste0(format(round(x, d), nsmall = d), "%")
+
+# ---- Select QID172 fields -------------------------------------------------------
+agree_levels <- c("Strongly agree", "Somewhat agree", "Neither agree nor disagree",
+                  "Somewhat disagree", "Strongly disagree")
+
+apr172 <- apr %>%
+  transmute(response_id,
+            cds_code, school_name, lea, cohort, region,
+            agree_171 = factor(as.character(climate_improved), levels = agree_levels),
+            text      = qid172)
+
+# ---- Clean --------------------------------------------------------------------
+placeholder <- "^\\s*(n/?a\\b.*|na|none|nothing|no|not applicable|tbd|0|-+|\\.+)\\s*\\.?\\s*$"
+
+resp <- apr172 %>%
+  filter(!is.na(text)) %>%
+  mutate(text = str_squish(text)) %>%
+  filter(text != "", !str_detect(str_to_lower(text), placeholder)) %>%
+  mutate(n_words = str_count(text, "\\S+"))
+
+dupe_groups <- resp %>% count(key = str_to_lower(text)) %>% filter(n > 1)
+n_dupe_resp <- sum(dupe_groups$n)
+
+if (drop_duplicates) resp <- resp %>% distinct(str_to_lower(text), .keep_all = TRUE)
+
+n_schools <- nrow(apr172)
+n_resp    <- nrow(resp)
+n_agree   <- sum(apr172$agree_171 %in% agree_levels[1:2])
+n_notask  <- sum(apr172$agree_171 %in% agree_levels[3:5])
+
+# ---- Stop words ---------------------------------------------------------------
+prompt_words <- c(
+  "school", "schools", "climate", "ccspp", "grant", "community", "communities",
+  "implementation", "implemented", "implementing", "california", "partnership",
+  "partnerships", "program", "programs", "improvement", "improvements",
+  "improved", "improve", "observed", "activities", "connected", "increase",
+  "increased", "including", "year", "years", "also", "overall", "campus",
+  "site", "cs", "csp", "ccs", "school's", "we've", "can", "will", "well")
+stop_all <- bind_rows(stop_words, tibble(word = prompt_words, lexicon = "custom"))
+
+merge_forms <- function(w) {
+  recode(w, students = "student", families = "family", supports = "support",
+         parents = "parent", relationships = "relationship",
+         opportunities = "opportunity", events = "event", partners = "partner",
+         resources = "resource", services = "service", behaviors = "behavior",
+         suspensions = "suspension", referrals = "referral",
+         teachers = "teacher", activities = "activity")
+}
+
+# ---- Word and phrase frequency ------------------------------------------------
+word_freq <- resp %>%
+  select(response_id, text) %>%
+  unnest_tokens(word, text) %>%
+  mutate(word = str_remove_all(word, "'s$")) %>%
+  filter(!str_detect(word, "^[0-9.,%]+$"), str_length(word) > 2) %>%
+  anti_join(stop_all, by = "word") %>%
+  mutate(word = merge_forms(word)) %>%
+  group_by(word) %>%
+  summarise(count = n(), n_responses = n_distinct(response_id), .groups = "drop") %>%
+  mutate(pct_responses = 100 * n_responses / n_resp) %>%
+  arrange(desc(count))
+
+bigram_freq <- resp %>%
+  select(response_id, text) %>%
+  unnest_tokens(bigram, text, token = "ngrams", n = 2) %>%
+  filter(!is.na(bigram)) %>%
+  separate(bigram, c("w1", "w2"), sep = " ", remove = FALSE) %>%
+  filter(!w1 %in% stop_all$word, !w2 %in% stop_all$word,
+         !str_detect(w1, "^[0-9]"), !str_detect(w2, "^[0-9]")) %>%
+  group_by(bigram) %>%
+  summarise(count = n(), n_responses = n_distinct(response_id), .groups = "drop") %>%
+  mutate(pct_responses = 100 * n_responses / n_resp) %>%
+  arrange(desc(count))
+
+bg <- function(b) bigram_freq$pct_responses[bigram_freq$bigram == b]
+
+# ---- Themes -------------------------------------------------------------------
+themes <- c(
+  "Family engagement" = "famil|parent|caregiver|guardian",
+  "Belonging / connectedness" =
+    "belonging|connectedness|connection|feel(s|ing)? (more )?connected|welcom|sense of community",
+  "Relationships (student-staff, trust)" = "relationship|trust|caring adult|mentor",
+  "SEL / mental health / wellness" =
+    "social[- ]emotional|\\bsel\\b|mental health|wellness|well-being|wellbeing|counsel|therap|social worker",
+  "Enrichment / extracurricular / events" =
+    "enrichment|after[- ]school|extracurricular|\\bclubs?\\b|events?\\b|field trip|sports|family night",
+  "Basic needs / integrated services" =
+    "food|pantry|clothing|closet|basic needs|resource|health (services|clinic)|dental|vision|wraparound|integrated (student )?support",
+  "Behavior / discipline / suspensions" =
+    "behavior|suspension|discipline|referral|expulsion|pbis|restorative|conflict|fight",
+  "Cites survey / data evidence" =
+    "survey|chks|healthy kids|panorama|dashboard|\\bdata\\b|[0-9]+(\\.[0-9]+)?\\s?%|percent",
+  "Staff collaboration / morale" =
+    "staff (morale|collaboration|retention|culture)|collaborat|teacher (retention|morale)|professional development",
+  "Academic outcomes" =
+    "academic|achievement|reading|literacy|math|grades|test score|graduation",
+  "Attendance / chronic absenteeism" = "attendance|absentee|absence|truan|tard",
+  "Community partners" =
+    "community partner|partner (organization|agenc)|partnered|partners\\b|\\bagenc|nonprofit|community[- ]based organization|\\bcbos?\\b",
+  "Safety" = "\\bsafe|safety|bully",
+  "Student voice / leadership" =
+    "student voice|student leader|youth voice|student input|student council|\\basb\\b|youth leader")
+
+text_lc <- str_to_lower(resp$text)
+resp_coded <- bind_cols(resp, as_tibble(lapply(themes, \(p) str_detect(text_lc, p))))
+
+theme_long <- resp_coded %>%
+  pivot_longer(all_of(names(themes)), names_to = "theme", values_to = "hit")
+
+theme_prev <- theme_long %>%
+  group_by(theme) %>%
+  summarise(n_responses = sum(hit), pct = 100 * mean(hit), .groups = "drop") %>%
+  arrange(desc(pct))
+tp <- function(t) theme_prev$pct[theme_prev$theme == t]
+
+theme_by_agree <- theme_long %>%
+  filter(agree_171 %in% agree_levels[1:2]) %>%
+  group_by(theme, agree_171) %>%
+  summarise(pct = 100 * mean(hit), .groups = "drop") %>%
+  pivot_wider(names_from = agree_171, values_from = pct) %>%
+  mutate(diff = `Strongly agree` - `Somewhat agree`)
+ta <- function(t) theme_by_agree$diff[theme_by_agree$theme == t]
+
+theme_by_region <- theme_long %>%
+  filter(!is.na(region)) %>%
+  group_by(region, theme) %>%
+  summarise(pct = 100 * mean(hit), n = n(), .groups = "drop")
+tr <- function(r, t) theme_by_region$pct[theme_by_region$region == r & theme_by_region$theme == t]
+
+theme_by_cohort <- theme_long %>%
+  group_by(cohort, theme) %>%
+  summarise(pct = 100 * mean(hit), n = n(), .groups = "drop")
+tc <- function(c, t) theme_by_cohort$pct[theme_by_cohort$cohort == c & theme_by_cohort$theme == t]
+
+# Who answered QID172, by cohort (answering depends on agreeing on QID171)
+answered_by_cohort <- apr172 %>%
+  group_by(cohort) %>%
+  summarise(schools = n(),
+            agree = sum(agree_171 %in% agree_levels[1:2]),
+            strongly = sum(agree_171 == "Strongly agree", na.rm = TRUE),
+            .groups = "drop") %>%
+  left_join(resp %>% count(cohort, name = "responses"), by = "cohort") %>%
+  mutate(pct_answered = 100 * responses / schools,
+         pct_strong_of_resp = 100 * strongly / agree)
+abc <- function(c, v) answered_by_cohort[[v]][answered_by_cohort$cohort == c]
+
+# Shared heatmap for theme x group
+theme_heatmap <- function(df, group) {
+  lab <- df %>% distinct(.data[[group]], n) %>%
+    mutate(label = paste0(str_wrap(as.character(.data[[group]]), 10), "\n(n = ", n, ")"))
+  df %>%
+    left_join(lab %>% select(all_of(group), label), by = group) %>%
+    mutate(label = factor(label, levels = lab$label[order(lab[[group]])]),
+           theme = factor(theme, levels = rev(theme_prev$theme))) %>%
+    ggplot(aes(label, theme, fill = pct)) +
+    geom_tile(color = "white", linewidth = 0.6) +
+    geom_text(aes(label = round(pct), color = pct > 60), size = 3.2) +
+    scale_fill_gradient(low = "#EAF2FA", high = "#003B5C", limits = c(0, 100), name = "%") +
+    scale_color_manual(values = c(`TRUE` = "white", `FALSE` = "#1a1a1a"), guide = "none") +
+    labs(x = NULL, y = NULL) +
+    theme_minimal(base_size = 11) +
+    theme(panel.grid = element_blank(), axis.text.x = element_text(size = 9))
+}
+
+# ---- Evidence specificity -----------------------------------------------------
+evidence_patterns <- c(
+  "Gives a % figure" = "[0-9]+(\\.[0-9]+)?\\s?%",
+  "Names California Healthy Kids Survey" = "chks|healthy kids",
+  "Names Panorama" = "panorama",
+  "Names California School Dashboard" = "dashboard",
+  "Reports fewer suspensions / referrals / incidents" =
+    "(decreas|reduc|declin|fewer|drop)\\w*[^.]{0,60}(suspension|referral|incident|behavior)|(suspension|referral|incident)s?[^.]{0,40}(decreas|reduc|declin|drop)",
+  "Reports better attendance / less chronic absenteeism" =
+    "absenteeism[^.]{0,50}(decreas|reduc|declin|drop)|(decreas|reduc|declin)\\w*[^.]{0,40}absentee|attendance[^.]{0,30}(increas|improv)|(increas|improv)\\w*[^.]{0,30}attendance",
+  "Anecdotal framing (\"we have observed / noticed / seen\")" =
+    "we have (observed|noticed|seen)|anecdotal",
+  "Mentions a challenge (however / despite / challenge)" = "however|challenge|despite")
+
+evidence <- tibble(indicator = names(evidence_patterns),
+                   n = sapply(evidence_patterns, \(p) sum(str_detect(text_lc, p)))) %>%
+  mutate(pct = 100 * n / n_resp)
+ev <- function(i) evidence$pct[evidence$indicator == i]
+
+data_by_agree <- resp_coded %>%
+  filter(agree_171 %in% agree_levels[1:2]) %>%
+  group_by(agree_171) %>%
+  summarise(pct = 100 * mean(`Cites survey / data evidence`))
+dba <- function(a) data_by_agree$pct[data_by_agree$agree_171 == a]
+
+# ---- Example quotes -----------------------------------------------------------
+# Each excerpt is copied word for word from the QID172 response with that
+# ResponseId. The check below stops the render if any excerpt is not found
+# verbatim in the data, so a quote cannot be altered or invented.
+quotes <- tribble(
+  ~response_id, ~section, ~label, ~excerpt,
+  "R_5uHBmzhpaRSQXy8", "themes", "Family engagement",
+  "Parents now navigate the campus with a greater sense of agency and trust, knowing the school operates as a true extension of their neighborhood.",
+  "R_6ZIeNgMAmCIfI3v", "themes", "Family engagement",
+  "These opportunities have helped families feel more connected to our school and have given them a voice in school decisions.",
+  "R_5psFeQNLsnaNyyi", "themes", "SEL / mental health / wellness",
+  "Through social-emotional learning lessons, lunch bunch groups, counseling services, and mindfulness activities, students have developed healthier coping strategies and improved communication skills.",
+  "R_6m8ibFqwq2oWV70", "themes", "Basic needs / integrated services",
+  "We have distributed essential items, including transportation support, clothing, and hygiene products, to reduce barriers to attendance and engagement.",
+  "R_1Ht5aeTwcdWdpv8", "themes", "Basic needs / integrated services",
+  "Partnerships providing mental health counseling, vision services, dental care, food assistance, and community resources have helped address barriers that impact student well-being and readiness to learn.",
+  "R_73sAAUVPd2qSfKO", "themes", "Staff collaboration / morale",
+  "Staff collaboration around behavior supports has also improved, contributing to stronger trust among staff and between staff and students.",
+  "R_6inuqni9ldWhiJH", "themes", "Student voice / leadership",
+  "Student voice was at the forefront as peers shared calendar events, celebrated birthdays, provided weather forecasts and even interviewed each other on the playground!",
+  "R_1OvEwAeefWh6XCH", "evidence", "Specific data",
+  "Complementing these efforts, California Dashboard results show a reduction in chronic absenteeism from 41.5% to 35.7% and a decrease in suspension rates from 5.4% to 4.7%.",
+  "R_72EkBWHMXx2n6XD", "evidence", "Specific data",
+  "CHKS data shows school connectedness rising to roughly 50% (from 39% in 2023), academic motivation near 62%, perceived safety near 59%, and an increased sense of belonging, alongside a declining suspension rate (2.5%, Green) and improving attendance.",
+  "R_7AMZsfU925SdBQi", "evidence", "General claim, no data",
+  "These combined efforts have contributed to a more inclusive, relationship-centered school culture where students and families feel increasingly connected, supported, and valued.",
+  "R_5Gx2KAVqCU0KLl3", "evidence", "Mixed results",
+  "School climate scores among students in grades 3–6 declined slightly from 49% to 47% favorable on the Panorama School Climate measure, and suspension rates remain at Orange on the CA Dashboard for multiple subgroups.",
+  "R_1FznQQYP03PEwVP", "evidence", "Mixed results",
+  "However, Self-Efficacy ranks around the 20th percentile nationally with a 40% favorable response rate and a 5-point decline, suggesting students struggle with confidence in their academic abilities."
+)
+
+quotes <- quotes %>%
+  left_join(apr172 %>% select(response_id, cohort, region, agree_171, full_text = text),
+            by = "response_id") %>%
+  mutate(found = str_detect(str_squish(full_text), fixed(excerpt)))
+
+if (any(is.na(quotes$full_text)) || !all(quotes$found)) {
+  stop("Quote check failed (not found verbatim): ",
+       paste(quotes$response_id[is.na(quotes$found) | !quotes$found], collapse = ", "))
+}
+
+# Print quotes as blockquotes. Attribution = cohort + region + QID171 rating only
+# (no school names, since this page may be public).
+show_quotes <- function(sec, lab = NULL) {
+  q <- quotes %>% filter(section == sec)
+  if (!is.null(lab)) q <- q %>% filter(label %in% lab)
+  for (i in seq_len(nrow(q))) {
+    cat("> ", q$excerpt[i], "\n>\n> <span class='quote-source'>— ",
+        as.character(q$cohort[i]), " · ", q$region[i], " · ",
+        as.character(q$agree_171[i]),
+        "</span>\n\n", sep = "")
+  }
+}
+```
+
+::: hero-banner
+# How do CCSPP schools describe improvements in school climate?
+:::
+
+## Overview of *School Climate* in Year 4 {#overview}
+
+As presented in [School Climate: Reported Improvements](school-climate-reported-improvements.qmd), 80% of CCSPP schools report that their school climate has improved since beginning CCSPP implementation. Schools’ written responses offer a deeper understanding of the nature of these improvements and the practices they associate with them.
+
+As part of the 2025–26 Annual Progress Report (APR), schools that somewhat or strongly agreed that their school climate had improved were asked to respond to the following question:
+
+> *What improvements in school climate have you observed since the implementation of your CCSPP grant that you believe are connected to CCSPP activities? Please describe.*
+
+The following analysis draws on 1,863 written responses. Schools could provide responses of up to 300 words, with a median response length of 221 words.
+
+### Key Findings
+
+Four key findings emerge from the analysis:
+
+- **Relationships are central to how schools describe improvements in school climate.** Family engagement (83%), belonging and connectedness (77%), and relationships and trust (68%) are the three most frequently identified themes in schools’ written responses.
+- **Schools frequently connect improvements in school climate to efforts to support students’ social and emotional well-being.** The phrases “social emotional,” “mental health,” and “restorative practices” appear in 35%, 21%, and 16% of responses, respectively.
+- **Student voice and leadership are less prominent in schools’ descriptions of improvements.** Despite being central to the community schools approach, student voice and leadership constitute the least frequently identified theme (23%).
+- **Schools vary in the evidence they provide to document improvements in school climate.** Approximately half of responses reference surveys or data, but only 22.5% include a percentage. Relatively few explicitly reference a specific data source, such as Panorama surveys (6%), the California Healthy Kids Survey (5%), or the California School Dashboard (2%).
+
+## Understanding the Nature of Reported Improvements in School Climate
+
+Schools describe improvements in school climate in ways that extend beyond traditional measures of school safety and student behavior. Their responses emphasize relationships among students, families, and educators; a sense of belonging and connectedness; and efforts to create more supportive school communities.
+
+The chart below presents the percentage of written responses referencing each of the 14 themes examined in the analysis. Themes were identified using keyword patterns, and individual responses may reference multiple themes.
+
+::: fig-caption
+Percentage of written responses referencing each school climate theme, 2025–26.
+:::
+
+```{r}
+#| label: themes-chart
+#| fig-width: 8
+#| fig-height: 5.5
+#| fig-alt: "Bar chart of theme prevalence, led by family engagement and belonging, with student voice lowest."
+theme_prev %>%
+  mutate(theme = reorder(theme, pct)) %>%
+  ggplot(aes(pct, theme)) +
+  geom_col(fill = blue, width = 0.7) +
+  geom_text(aes(label = pct(pct)), hjust = -0.15, size = 3.4) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.1)), labels = \(x) paste0(x, "%")) +
+  labs(x = "% of responses", y = NULL) +
+  theme_apr
+```
+
+::: fig-note
+Share of responses mentioning each theme.
+:::
+
+Family engagement is the most frequently identified theme (83%), followed by belonging and connectedness (77%) and relationships and trust (68%). Schools also frequently reference social-emotional learning, mental health, and wellness (64%); enrichment opportunities and extracurricular activities (58%); and efforts to address basic needs and provide integrated services (54%).
+
+Schools’ descriptions also reference behavior and discipline (54%), staff collaboration and morale (51%), academic outcomes (42%), attendance (39%), community partnerships (39%), and school safety (33%). Together, these themes illustrate the multiple dimensions of school life that schools associate with improvements in school climate.
+
+Student voice and leadership, referenced in 23% of responses, is the least frequently identified theme. This finding is particularly notable given the emphasis the community schools approach places on young people as active participants in shaping their schools.
+
+## School Climate Improvements in Schools’ Own Words
+
+Schools’ written responses illustrate how these themes are experienced in practice. The excerpts below provide examples of the relationships, supports, and opportunities schools associate with improvements in school climate.
+
+### Family Engagement
+
+Schools describe not only increased family participation but also efforts to strengthen relationships with families, build trust, and expand opportunities for families to participate in school decisions.
+
+```{r}
+#| results: asis
+show_quotes("themes", "Family engagement")
+```
+
+### Social-Emotional Learning and Mental Health Supports
+
+Schools describe how social-emotional learning opportunities, counseling, and other wellness supports contribute to students’ well-being and strengthen their relationships with others.
+
+```{r}
+#| results: asis
+show_quotes("themes", "SEL / mental health / wellness")
+```
+
+### Basic Needs and Integrated Student Supports
+
+Schools connect improvements in school climate to efforts to address barriers to learning and participation. Their responses illustrate how integrated supports help address students’ and families’ needs and create conditions that support engagement in school.
+
+```{r}
+#| results: asis
+show_quotes("themes", "Basic needs / integrated services")
+```
+
+### Staff Collaboration
+
+Improvements in school climate are also described in relation to adults’ experiences in schools. Responses highlight opportunities for educators and staff to work together and develop more coordinated approaches to supporting students.
+
+```{r}
+#| results: asis
+show_quotes("themes", "Staff collaboration / morale")
+```
+
+### Student Voice and Leadership
+
+Although student voice and leadership are less frequently referenced, some schools describe creating opportunities for young people to take on leadership roles and contribute to schoolwide activities.
+
+```{r}
+#| results: asis
+show_quotes("themes", "Student voice / leadership")
+```
+
+*Note: All quotations are drawn verbatim from schools’ written APR responses and are presented anonymously.*
+
+## How Do Descriptions of Improvements Vary Across Schools?
+
+### Differences by Level of Agreement
+
+Schools that strongly agree and those that somewhat agree that their school climate has improved describe many similar changes. Family engagement, belonging, and relationships are prominent themes among both groups.
+
+However, schools that strongly agree are more likely to reference behavior and discipline (a difference of 9 percentage points), academic outcomes (approximately 6 percentage points), and attendance (approximately 5 percentage points). Schools that strongly agree are slightly less likely to reference surveys or data than those that somewhat agree (49% compared with 53%).
+
+::: fig-caption
+Percentage of written responses referencing each theme, by level of agreement that school climate has improved, 2025–26.
+:::
+
+```{r}
+#| label: agree-table
+theme_by_agree %>%
+  arrange(desc(`Strongly agree`)) %>%
+  transmute(Theme = theme,
+            `Strongly agree` = pct(`Strongly agree`),
+            `Somewhat agree` = pct(`Somewhat agree`),
+            `Difference (pts)` = sprintf("%+.1f", diff)) %>%
+  kable(align = "lrrr")
+```
+
+### Differences Across Cohorts
+
+The proportion of schools providing written responses varies across cohorts. Approximately 82–85% of schools in Cohorts 1–3 provided written responses, compared with 55% of Cohort 4 schools. Among schools providing written responses, 56% of Cohort 1 schools strongly agreed that their school climate had improved, compared with 26% of Cohort 4 schools.
+
+::: fig-caption
+Participation in the open-ended school climate question, by cohort, 2025–26.
+:::
+
+```{r}
+#| label: cohort-table
+answered_by_cohort %>%
+  transmute(Cohort = cohort,
+            Schools = schools,
+            `Agreed climate improved` = agree,
+            `Written responses` = responses,
+            `% of cohort answering` = pct(pct_answered),
+            `% of responders strongly agreeing` = pct(pct_strong_of_resp)) %>%
+  kable(align = "lrrrrr")
+```
+
+As the chart below illustrates, the themes emerging from schools’ written responses are broadly similar across cohorts, with family engagement, belonging, and relationships consistently prominent.
+
+::: fig-caption
+Percentage of written responses referencing each school climate theme, by cohort, 2025–26.
+:::
+
+```{r}
+#| label: cohort-chart
+#| fig-width: 7
+#| fig-height: 6
+#| fig-alt: "Heatmap of themes by cohort. Themes are similar across cohorts; Cohort 4 mentions family engagement, relationships and basic needs more, and SEL less."
+theme_heatmap(theme_by_cohort, "cohort")
+```
+
+Some notable differences emerge between the earliest and most recent cohorts. Cohort 4 respondents are more likely than Cohort 1 respondents to reference basic needs and integrated services (62% compared with 48%), relationships and trust (75% compared with 66%), and family engagement (88% compared with 78%).
+
+Cohort 4 respondents are less likely than Cohort 1 respondents to reference social-emotional learning, mental health, and wellness (55% compared with 63%). School safety is most frequently referenced by Cohort 1 respondents (39%).
+
+These differences highlight variation in the themes emphasized by schools in different cohorts.
+
+*Note: Comparisons across cohorts should be interpreted in light of differences in the proportion of schools providing written responses, particularly the lower response rate among Cohort 4 schools. These comparisons do not reflect changes within individual schools over time.*
+
+## What Evidence Do Schools Provide of Improvements in School Climate?
+
+As presented in [School Climate: Reported Improvements](school-climate-reported-improvements.qmd), 99% of CCSPP schools report collecting data and tracking progress on school climate. Approximately half of schools’ written responses reference surveys or data, but only 22.5% include a percentage, and relatively few explicitly name a data source, such as Panorama surveys (6%), the California Healthy Kids Survey (5%), or the California School Dashboard (2%).
+
+As the chart below illustrates, schools draw on different types of evidence to describe improvements, including observations of changes in school culture and relationships (29%), improved attendance (17%), and reductions in suspensions, referrals, or other behavioral incidents (13%). Notably, 12% of responses also acknowledge challenges or mixed results, underscoring the importance of examining multiple dimensions of school climate.
+
+::: fig-caption
+Percentage of written responses referencing selected types of evidence and characteristics of reported improvements in school climate, 2025–26.
+:::
+
+```{r}
+#| label: evidence-chart
+#| fig-width: 8
+#| fig-height: 4.5
+#| fig-alt: "Bar chart showing that about a quarter of responses give a percentage and very few name a specific data source."
+evidence %>%
+  mutate(indicator = reorder(indicator, pct)) %>%
+  ggplot(aes(pct, indicator)) +
+  geom_col(fill = blue, width = 0.7) +
+  geom_text(aes(label = pct(pct, 1)), hjust = -0.15, size = 3.4) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.12)), labels = \(x) paste0(x, "%")) +
+  labs(x = "% of responses", y = NULL) +
+  theme_apr
+```
+
+The examples below illustrate variation in the ways schools describe and document improvements, from responses that reference specific quantitative measures to those that describe broader changes in school culture and relationships.
+
+### Descriptions of Change
+
+Other schools describe changes in school culture, relationships, and experiences without referencing specific quantitative measures.
+
+```{r}
+#| results: asis
+show_quotes("evidence", "General claim, no data")
+```
+
+### Mixed Results
+
+Some schools report challenges or declines in particular measures alongside improvements in other areas of school climate. These responses illustrate the importance of examining multiple dimensions of school climate.
+
+```{r}
+#| results: asis
+show_quotes("evidence", "Mixed results")
+```
+
+## Exploring the Language Schools Use to Describe Improvements
+
+The language schools use to describe improvements in school climate provides additional insight into how they understand school climate. As the chart below illustrates, the words *student* (95%), *family* (79%), *support* (77%), *staff* (72%), and *engagement* (71%) appear in a large majority of responses. References to *relationship* (61%) and *belonging* (51%) further reinforce the relational dimensions of school climate. Together, these findings complement the thematic analysis, highlighting the centrality of people, relationships, and supports in schools’ descriptions of improvements in school climate.
+
+::: fig-caption
+Percentage of written responses containing each of the 25 words shown, 2025–26.
+:::
+
+```{r}
+#| label: topwords-chart
+#| fig-width: 7
+#| fig-height: 6.5
+#| fig-alt: "Bar chart of the 25 words used by the most responses."
+word_freq %>%
+  slice_max(n_responses, n = 25) %>%
+  mutate(word = reorder(word, pct_responses)) %>%
+  ggplot(aes(pct_responses, word)) +
+  geom_col(fill = blue, width = 0.7) +
+  geom_text(aes(label = pct(pct_responses)), hjust = -0.15, size = 3.2) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.12)), labels = \(x) paste0(x, "%")) +
+  labs(x = "% of responses using the word", y = NULL) +
+  theme_apr
+```
+
+## Methods and Limitations {#methods}
+
+::: {.callout-note .methods-small collapse="true"}
+## Show methods, limitations, and keyword patterns
+
+The analysis draws on 1,863 usable written responses from the 2025–26 APR. The analysis includes word and phrase frequencies, keyword-based identification of themes and evidence types, and illustrative quotations selected from schools’ responses.
+
+#### Limitations
+
+- **Keyword-based analysis.** Themes and evidence types were identified using keyword patterns rather than manual coding of all responses. This approach may miss relevant descriptions that use different language or identify some references that do not substantively reflect a theme.
+- **Participation in the open-ended question.** Only schools agreeing that their school climate had improved were asked to provide written responses. Findings do not represent schools that were neutral or disagreed.
+- **Duplicate responses.** A total of 119 responses (6.4%) exactly match another response across 36 groups. These responses are included in the analysis.
+- **Variation in response rates across cohorts.** Cohort 4 schools are underrepresented in the written responses because a smaller proportion reported improvements in school climate and were therefore eligible to answer the open-ended question.
+- **Interpretation of frequencies.** The frequency with which a word, phrase, or theme appears does not necessarily indicate the importance of that theme, the quality of implementation, or the extent of improvements experienced.
+
+#### Processing Steps
+
+1.  Used the same 2025–26 APR data as the companion [School Climate: Reported Improvements](school-climate-reported-improvements.qmd) page, including the 2,381 schools with a valid cohort, region, and state school code (CDS code).
+2.  Removed blank and placeholder responses (e.g., “N/A”).
+3.  Split each response into individual words and removed common filler words and words that repeat the question. Singular and plural forms were combined.
+4.  Calculated the frequency of individual words and two-word phrases, including both total mentions and the number of responses containing each word or phrase.
+5.  Identified themes and evidence types using the keyword patterns presented in the table below.
+6.  Selected illustrative quotations from responses matching each theme, excluding duplicate responses and sentences that identify individual schools. All quotations are presented anonymously and verified against the original responses.
+
+::: fig-caption
+Keyword patterns used to identify themes in schools’ written responses.
+:::
+
+```{r}
+#| label: codebook-table
+tibble(Theme = names(themes), `Keywords searched for` = unname(themes)) %>%
+  kable()
+```
+:::

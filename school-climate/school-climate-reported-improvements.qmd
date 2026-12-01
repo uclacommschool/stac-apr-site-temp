@@ -7,6 +7,8 @@ format:
       - brand
     css: styles.css
     toc: false
+aliases:
+  - school-climate-dashboard.html
 ---
 
 ```{=html}
@@ -102,12 +104,10 @@ format:
   color: #5F6973;
   font-style: italic;
 }
-/* Figure titles above the charts (match figure captions elsewhere on the site) */
-.fig-caption {
-  font-size: 0.9rem;
-  color: #212529;
-  font-weight: 600;
-  margin: 4px 0 10px;
+/* Extra space above a figure label that directly follows another chart
+   (2nd and 4th chart), so consecutive charts read as separate */
+.fig-caption.fig-follows {
+  margin-top: 2.5rem;
 }
 </style>
 <!--
@@ -162,7 +162,7 @@ Four key findings emerge from the Year 4 APR:
 
 Across all four cohorts, nearly all CCSPP schools report collecting data and tracking progress on school climate, and a large majority report improvements since beginning CCSPP implementation. However, the strength of agreement that school climate has improved varies across cohorts.
 
-Figures 1 and 2 allow readers to explore these findings across cohorts, regions, local educational agencies (LEAs), and individual schools.
+The charts below allow readers to explore these findings across cohorts, regions, local educational agencies (LEAs), and individual schools.
 
 **Instructions:** Select a CCSPP Cohort, Region, Local Educational Agency (LEA), and/or School to filter the charts on this page. Hover over or tap any bar for additional details.
 
@@ -348,7 +348,7 @@ function withTapTooltip(svg, invalidation) {
 ```
 
 ::: fig-caption
-Figure 1. Percentage of CCSPP schools collecting data and tracking progress on school climate, 2025–26.
+Percentage of CCSPP schools collecting and tracking progress on school climate, 2025–26.
 :::
 
 ### Does your school currently collect data and track progress on school climate?
@@ -399,8 +399,8 @@ withTapTooltip(Plot.plot({
 }), invalidation)
 ```
 
-::: fig-caption
-Figure 2. CCSPP schools’ reported improvements in school climate since beginning CCSPP implementation, 2025–26.
+::: {.fig-caption .fig-follows}
+CCSPP schools’ reported improvements in school climate since beginning CCSPP implementation, 2025–26.
 :::
 
 ### Our school climate has improved since we started implementing the CCSPP
@@ -468,25 +468,25 @@ withTapTooltip(Plot.plot({
 }), invalidation)
 ```
 
-### Understanding Differences Across Cohorts
+## Understanding Differences Across Cohorts
 
-#### All Schools
+### All Schools
 
 Across all four cohorts, 80% of CCSPP schools agree that their school climate has improved since they began implementing the CCSPP, with 46% somewhat agreeing and 34% strongly agreeing. Another 13% neither agree nor disagree, and 7% disagree, including 5% who strongly disagree and 2% who somewhat disagree. Although a large majority of schools report improvements, the strength of agreement varies considerably across cohorts.
 
-#### Cohort 1
+### Cohort 1
 
 In their fourth year of implementation, Cohort 1 schools report the strongest agreement that their school climate has improved. Eighty-five percent agree, including nearly half (48%) who strongly agree—the highest percentage across all four cohorts. Only 6% neither agree nor disagree. At the same time, 8% strongly disagree, also the highest percentage across cohorts, highlighting variation in schools’ experiences even among those further along in implementation.
 
-#### Cohort 2
+### Cohort 2
 
 In their third year of implementation, 83% of Cohort 2 schools agree that their school climate has improved, with 44% somewhat agreeing and 39% strongly agreeing. Although nearly all Cohort 2 schools collect and track school climate data (98%), this cohort reports the lowest rate of data collection and the highest percentage of schools disagreeing that school climate has improved (10%).
 
-#### Cohort 3
+### Cohort 3
 
 In their second year of implementation, 85% of Cohort 3 schools agree that their school climate has improved, matching Cohort 1 in overall agreement. However, a larger share somewhat agree (52%) than strongly agree (33%). Cohort 3 also reports the lowest percentage of schools disagreeing that their school climate has improved (6%).
 
-#### Cohort 4
+### Cohort 4
 
 In their first year of implementation, 99% of Cohort 4 schools report collecting and tracking school climate data. Fifty-eight percent agree that their school climate has improved, including 15% who strongly agree. More than one-third (36%) neither agree nor disagree—four to six times the rate of other cohorts. Only 7% disagree. The relatively large share of neutral responses is a distinguishing feature of this cohort.
 
@@ -498,7 +498,7 @@ The Year 4 APR provides an opportunity to examine the relationship between schoo
 
 Across all five strategies, schools in the Visioning, Engaging, and Transforming phases report similarly high rates of school climate data collection (98–99%). However, more pronounced differences emerge when examining schools’ assessments of improvements in school climate.
 
-**Instructions:** Select a Capacity-Building Strategy to update Figures 3 and 4.
+**Instructions:** Select a Capacity-Building Strategy to update the two charts below.
 
 ```{ojs}
 //| echo: false
@@ -518,7 +518,7 @@ cbsScopedLong = filteredLong.filter(d => d.strategy === cbsStrategyFilter)
 ```
 
 ::: fig-caption
-Figure 3. School climate data collection by Capacity-Building Strategy and phase of growth, 2025–26.
+School climate data collection by Capacity-Building Strategy and phase of growth, 2025–26.
 :::
 
 ### Does your school currently collect data and track progress on school climate?
@@ -578,8 +578,8 @@ withTapTooltip(Plot.plot({
 }), invalidation)
 ```
 
-::: fig-caption
-Figure 4. Reported improvements in school climate by Capacity-Building Strategy and phase of growth, 2025–26.
+::: {.fig-caption .fig-follows}
+Reported improvements in school climate by Capacity-Building Strategy and phase of growth, 2025–26.
 :::
 
 ### Our school climate has improved since we started implementing the CCSPP
@@ -651,34 +651,34 @@ withTapTooltip(Plot.plot({
 }), invalidation)
 ```
 
-### Understanding Differences Across the Capacity-Building Strategies
+## Understanding Differences Across the Capacity-Building Strategies
 
-#### Overview
+### Overview
 
 Across all five Capacity-Building Strategies, schools in more advanced phases of growth are substantially more likely to strongly agree that their school climate has improved. Approximately one-fifth of schools in the Visioning phase strongly agree, compared with approximately half of schools in the Transforming phase. Neutral responses also decline considerably across phases, from approximately 23–30% among schools in Visioning to approximately 5–6% among schools in Transforming.
 
 At the same time, strong disagreement is more common among schools in the Transforming phase (approximately 10%) than among schools in the Visioning phase (approximately 2%). Although most schools in more advanced phases report positive changes, these findings highlight variation in schools’ experiences.
 
-#### Shared Commitment, Understanding, and Priorities
+### Shared Commitment, Understanding, and Priorities
 
 Among schools in the Visioning phase, 30% neither agree nor disagree that their school climate has improved, and only 19% strongly agree. In contrast, 85% of schools in the Engaging phase and 84% in the Transforming phase agree that their school climate has improved. Half of schools in the Transforming phase strongly agree. The most pronounced differences across phases are in the strength of agreement and the declining share of neutral responses.
 
-#### Centering Community-Based Learning
+### Centering Community-Based Learning
 
 Strong agreement that school climate has improved is substantially higher across successive phases of growth: 21% among schools in Visioning, 40% in Engaging, and 52% in Transforming. Neutral responses are also less common among schools in Transforming (6%) than among schools in Visioning (23%). However, 10% of schools in the Transforming phase strongly disagree that their school climate has improved.
 
-#### Collaborative Leadership
+### Collaborative Leadership
 
 Collaborative Leadership exhibits the largest difference in strong agreement between schools in the Visioning and Transforming phases. Only 69% of schools in Visioning agree that their school climate has improved, including 21% who strongly agree. Strong agreement is higher among schools in Engaging (35%) and Transforming (54%). The latter is the highest percentage of strong agreement across all five strategies. At the same time, 11% of schools in the Transforming phase strongly disagree, illustrating variation in reported experiences.
 
-#### Sustaining Staff and Resources
+### Sustaining Staff and Resources
 
 Strong agreement that school climate has improved is higher among schools in more advanced phases of growth, ranging from 21% in Visioning to 37% in Engaging and 48% in Transforming. Neutral responses decline from 26% among schools in Visioning to 6% among schools in Transforming. Overall agreement is similar among schools in the Engaging (84%) and Transforming (83%) phases, indicating that the most notable difference between these two groups is the strength of agreement.
 
-#### Strategic Community Partnerships
+### Strategic Community Partnerships
 
 Strategic Community Partnerships has the largest number of schools in the Transforming phase (514). Among these schools, approximately 84% agree that their school climate has improved. Strong agreement is considerably higher among schools in Transforming (47%) than among those in Visioning (19%), while 30% of schools in Visioning neither agree nor disagree. Schools in the Transforming phase also report the lowest percentage of strong disagreement (9%) among the five strategies’ Transforming groups.
 
 *Note: These findings reflect associations between schools’ self-assessed phases of growth and reported improvements in school climate. Differences may partly reflect cohort membership, as schools in earlier years of implementation are more likely to be in the Visioning phase. These comparisons do not establish changes within individual schools over time or a causal relationship between CBS implementation and improvements in school climate. Schools without a reported phase of growth (two to eight schools per strategy) are not interpreted.*
 
-To learn more about the nature of the improvements schools report, explore [School Climate: Understanding Improvements](school-climate-qual.qmd).
+To learn more about the nature of the improvements schools report, explore [School Climate: Understanding Improvements](school-climate-understanding-improvements.qmd).
