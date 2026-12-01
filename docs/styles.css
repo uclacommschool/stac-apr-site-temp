@@ -288,3 +288,11 @@ main.content .quarto-float-caption {
   color: #5F6973;
   margin: -0.5rem 0 1.25rem;
 }
+
+/* Chart titles above figures (unnumbered), used on all report pages */
+.fig-caption {
+  font-size: 0.9rem;
+  color: #212529;
+  font-weight: 600;
+  margin: 4px 0 10px;
+}
