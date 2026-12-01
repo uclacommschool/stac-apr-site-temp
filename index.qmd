@@ -23,10 +23,188 @@ pagetitle: "CCSPP APR"
 </style>
 ```
 
-::: hero-banner
-# California Community Schools Partnership Program Annual Progress Report
+```{=html}
+<style>
+/* ------------------------------------------------------------
+   Home page (APR Data & Insights) -- styles follow the
+   apr-home-page-draft.docx: navy section titles (#104B84),
+   dark gray body text (#343A40), gray subtitle (#5F6973).
+   ------------------------------------------------------------ */
+.home-page { color: #343A40; }
+.home-page h2,
+.home-page h3 {
+  color: #104B84;
+  font-weight: 700;
+}
+.home-page h2 {
+  font-size: 1.35rem;
+  border-bottom: none;
+  margin-top: 2rem;
+}
+.home-page h3 {
+  font-size: 1.1rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+.hero-banner .hero-subtitle {
+  color: #5F6973;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0.25rem 0 0;
+}
 
-## APR Data & Insights
+/* CCSPP at a Glance tiles */
+.glance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0.75rem 0 1.5rem;
+}
+.glance-tile {
+  flex: 1 1 130px;
+  border: 1px solid #DCE3EA;
+  border-radius: 8px;
+  padding: 14px 16px;
+  text-align: center;
+}
+.glance-num {
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #104B84;
+}
+.glance-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #104B84;
+  margin-top: 4px;
+}
+.glance-years {
+  flex: 2 1 220px;
+  text-align: left;
+  font-weight: 700;
+  color: #104B84;
+  line-height: 1.7;
+}
+
+/* "What are we learning" sections */
+.learn-section {
+  border-top: 1px solid #E3E8EE;
+  padding-top: 0.25rem;
+}
+.home-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #F3F7FB;
+  border-left: 4px solid #104B84;
+  border-radius: 4px;
+  padding: 10px 16px;
+  margin: 0.5rem 0 1rem;
+}
+.home-stat-num {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #104B84;
+  line-height: 1;
+}
+.explore-link a {
+  color: #104B84;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.explore-link a::after { content: " \2192"; }
+
+/* Horizontal bars (goals; engagement Option B) */
+.bar-list { margin: 0.5rem 0 1rem; }
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 15rem) 1fr 3rem;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+.bar-track {
+  background: #EEF2F6;
+  border-radius: 3px;
+  height: 14px;
+}
+.bar-fill {
+  background: #104B84;
+  height: 100%;
+  border-radius: 3px;
+}
+.bar-pct { font-weight: 700; text-align: right; }
+.chart-card {
+  border: 1px solid #DCE3EA;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 0.75rem 0;
+}
+.chart-card .chart-title { font-weight: 700; color: #104B84; margin: 0; }
+.chart-card .chart-sub { font-size: 0.85rem; margin: 2px 0 8px; }
+.chart-card .chart-note { font-size: 0.78rem; color: #5F6973; margin: 8px 0 0; }
+
+
+/* Whole-child charts: notes under bars, Year 1 / Year 4 legend, paired bars */
+.bar-callout {
+  font-size: 0.78rem;
+  color: #5F6973;
+  margin: -2px 0 12px;
+}
+.chart-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4px 16px;
+}
+.chart-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+.chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart-legend i {
+  display: inline-block;
+  width: 22px;
+  height: 11px;
+  border-radius: 2px;
+  background: #104B84;
+}
+.chart-legend i.year1,
+.bar-fill.year1 { background: #7FAEDB; }
+.bar-group {
+  display: grid;
+  grid-template-columns: minmax(150px, 15rem) 1fr;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.bar-pair-row {
+  display: grid;
+  grid-template-columns: 1fr 3rem;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0;
+}
+
+@media (max-width: 575.98px) {
+  .bar-row { grid-template-columns: 1fr 3rem; }
+  .bar-row .bar-label { grid-column: 1 / -1; }
+  .home-stat { flex-direction: column; align-items: flex-start; }
+  .bar-group { grid-template-columns: 1fr; gap: 2px; }
+}
+</style>
+```
+
+::: hero-banner
+# APR Data & Insights
+
+[California Community Schools Partnership Program \| Year 4 (2025–26)]{.hero-subtitle}
 :::
 
 ::: column-margin
@@ -34,7 +212,7 @@ pagetitle: "CCSPP APR"
 
 [**Previous APR Responses**]{style="color: #343a40;"}
 
--   [Data Request Tool](https://uclaed.co1.qualtrics.com/jfe/form/SV_9mLEu1IuNi6LZfo){target="_blank"}
+- [Data Request Tool](https://uclaed.co1.qualtrics.com/jfe/form/SV_9mLEu1IuNi6LZfo){target="_blank"}
 
 [**Community Schools Needs and Assets Assessment (NAA) Guide**]{style="color: #343a40;"}
 
@@ -42,9 +220,9 @@ pagetitle: "CCSPP APR"
 
 <summary>Guides</summary>
 
--   [NAA Guide – Full](https://cadigitalcommons.org/wp-content/uploads/2025/06/Deep-Needs-and-Asset-Assessment.pdf){target="_blank"}
+- [NAA Guide – Full](https://cadigitalcommons.org/wp-content/uploads/2025/06/Deep-Needs-and-Asset-Assessment.pdf){target="_blank"}
 
--   [NAA Guide – Condensed](https://cadigitalcommons.org/wp-content/uploads/2025/06/Needs-and-Assets-Assessment-Condensed.pdf){target="_blank"}
+- [NAA Guide – Condensed](https://cadigitalcommons.org/wp-content/uploads/2025/06/Needs-and-Assets-Assessment-Condensed.pdf){target="_blank"}
 
 </details>
 
@@ -54,7 +232,7 @@ pagetitle: "CCSPP APR"
 
 <summary>Rubrics</summary>
 
--   [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
+- [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
 
 </details>
 
@@ -64,34 +242,169 @@ pagetitle: "CCSPP APR"
 
 <summary>Self-Assessments</summary>
 
--   [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
+- [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
 
--   [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
+- [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
 
--   [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
+- [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
 
 </details>
 
 [**Whole Child & Family Supports Inventory**]{style="color: #343a40;"}
 
--   [Inventory Form](https://cadigitalcommons.org/wp-content/uploads/2025/07/Whole-Child-and-Family-Supports-Inventory-updated.pdf){target="_blank"}
+- [Inventory Form](https://cadigitalcommons.org/wp-content/uploads/2025/07/Whole-Child-and-Family-Supports-Inventory-updated.pdf){target="_blank"}
 :::
 
-**The Annual Progress Report (APR) serves as a tool to assess implementation progress and efforts, and to encourage reflection as part of an ongoing continuous improvement process.** The APR was designed to be filled out by each school's California Community Schools Partnership Program (CCSPP) shared decision-making team or council to ensure the perspectives of students, staff, families and community partners are captured. The reporting portal is intended to align with required annual update presentations on community school planning, including data and outcomes from the prior year at each school site.
+::::::::: home-page
+## About the Annual Progress Report
 
--   **Through the Capacity-Building Strategies, CCSPP schools are building the core organizational, relational, and leadership foundations required for community schools implementation.** In Year 3, “Strategic Community Partnerships” has the highest percentage of schools and LEAs with a self rating of being in the “Transforming” phase at 14%. Across all of the capacities, Year 3 findings for Cohort 1 show that schools are moving beyond the planning and visioning stage to true and enduring transformation. Learn more about schools’ capacities [here](https://uclacommschool.github.io/stac-apr-site/CBS/Schools%20-%20Capacity%20Building%20Strategies.html){target="_blank"} and about LEAs’ capacities [here](https://uclacommschool.github.io/stac-apr-site/CBS/cbs-lea.html){target="_blank"}.
+**The Annual Progress Report (APR) serves as a tool to assess implementation progress and efforts under the California Community Schools Partnership Program (CCSPP), and to encourage reflection as part of an ongoing continuous improvement process.** The APR was designed to be filled out by each school’s CCSPP shared decision-making team or council to ensure the perspectives of students, staff, families and community partners are captured. The reporting portal is intended to align with required annual update presentations on community school planning, including data and outcomes from the prior year at each school site. The APR is aligned with the California Community Schools Framework and also aligns with resources provided by the State Transformational Assistance Center (S-TAC) listed in the side bar.
 
--   **CCSPP schools are experiencing steady increases in engagement across groups — especially families and community partners — signaling stronger relational infrastructure.** Research tells us that these relationships are not peripheral; they are central to sustained implementation, equitable decision-making, and long-term success. Learn more [here](https://uclacommschool.github.io/stac-apr-site/Engaging%20Educational%20Partners.html){target="_blank"}.
+## CCSPP at a Glance
 
--   **CCSPP schools are implementing a wide variety of whole child and family supports.** Year 3 findings for Cohort 1 demonstrate a clear progression toward more comprehensive, integrated whole child implementation. Learn more [here](https://uclacommschool.github.io/stac-apr-site/WCFSI.html){target="_blank"}.
+```{=html}
+<div class="glance">
+  <div class="glance-tile">
+    <div class="glance-num">2,495</div>
+    <div class="glance-label">School sites</div>
+  </div>
+  <div class="glance-tile">
+    <div class="glance-num">527</div>
+    <div class="glance-label">LEAs</div>
+  </div>
+  <div class="glance-tile">
+    <div class="glance-num">4</div>
+    <div class="glance-label">Cohorts</div>
+  </div>
+  <div class="glance-tile glance-years">
+    Year 1 (2022-2023)<br>
+    Year 2 (2023-2024)<br>
+    Year 3 (2024-2025)<br>
+    Year 4 (2025-2026)
+  </div>
+</div>
+```
 
--   **CCSPP schools are identifying the measures that matter most to their communities and using them to guide continuous improvement.** Almost one-third of grantees in Year 3 indicate that they are using locally developed metrics to track progress in their school specific goals. Learn more [here](https://uclacommschool.github.io/stac-apr-site/Goals%20and%20Actions.html){target="_blank"}.
+## What Are We Learning from the APR?
 
--   **Most CCSPP districts and consortiums are developing systems to support school capacity to access, understand, and use data for continuous program improvement and pursuing policy initiatives that align with and reinforce the shared vision for community schooling.** Findings also show strong external coordination, particularly for newer cohorts. Learn more [here](https://uclacommschool.github.io/stac-apr-site/system-level-analysis.html){target="_blank"}.
+::: learn-section
+### Building Capacity
 
-The APR is aligned with the California Community Schools Framework and also aligns with resources provided by the State Transformational Assistance Center (S-TAC) listed in the side bar.
+In Year 4, “Strategic Community Partnerships” continues to be the strategy with the highest percentage of schools and LEAs with a self rating of “Transforming.” Across all of the capacities, findings for Cohorts 1, 2 and 3 show that schools are moving beyond the planning and visioning stage to true and enduring transformation.
 
-The visualizations and tables throughout this site reflect the data from the CCSPP APR for school sites for **Year 1 (2022-2023), Year 2 (2023- 2024), and Year 3 (2024-2025) school years.**
+```{=html}
+<div class="home-stat">
+  <span class="home-stat-num">80%</span>
+  <span>of Cohort 1 schools report reaching the Engaging or Transforming phase of community-based learning.</span>
+</div>
+```
+
+[[Explore capacity-building data](CBS/Schools%20-%20Capacity%20Building%20Strategies.qmd)]{.explore-link}
+:::
+
+::: learn-section
+### Strengthening Engagement
+
+Research tells us that relationships are not peripheral; they are central to sustained implementation, equitable decision-making, and long-term success. In Year 4, 80% of CCSPP schools showed high engagement of administrators (75-100%) and approximately half of schools had high engagement of certificated staff and students. Schools were most successful in engaging socioeconomically disadvantaged students and racially marginalized populations.
+
+```{=html}
+<div class="chart-card">
+  <p class="chart-title">Whose Voices Are Being Engaged?</p>
+  <p class="chart-sub">Percentage of schools reporting high engagement (75-100%) among selected student groups, Year 4</p>
+  <div class="bar-list">
+    <div class="bar-row"><div class="bar-label">Socioeconomically disadvantaged students</div><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><div class="bar-pct">54%</div></div>
+    <div class="bar-row"><div class="bar-label">Racially marginalized students</div><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><div class="bar-pct">44%</div></div>
+  </div>
+  <p class="chart-note">Year 4 APR, school-reported engagement. These percentages describe the share of schools reporting high engagement, not the percentage of students participating.</p>
+</div>
+```
+
+[[Explore engagement data](Engaging%20Educational%20Partners.qmd)]{.explore-link}
+:::
+
+::: learn-section
+### Supporting the Whole Child
+
+During 2025-26 school year, nearly 84% of all CCSPP schools provided programs and practices that teach socioemotional skills. Of those who implement them, 15% started thanks to CCSPP funds. Over 45% of schools in the program implemented community-based curriculum, pedagogy, and projects as part of their community schools work; of them, 30% started thanks to the CCSPP. Throughout the last four years, the percentage of Cohort 1 schools implementing programs and practices that teach socioemotional skills has grown from 88% to 93%, and schools implementing community-based curriculum, pedagogy, and projects has grown from 45% to 63%.
+
+```{=html}
+<div class="chart-card">
+  <p class="chart-title">What schools implemented in 2025–26</p>
+  <p class="chart-sub">Share of all CCSPP schools</p>
+  <div class="bar-list">
+    <div class="bar-row"><div class="bar-label">Programs and practices that teach socioemotional skills</div><div class="bar-track"><div class="bar-fill" style="width:84%"></div></div><div class="bar-pct">84%</div></div>
+    <div class="bar-callout">Of schools implementing this, <strong>15%</strong> started thanks to CCSPP funds.</div>
+    <div class="bar-row"><div class="bar-label">Community-based curriculum, pedagogy, and projects</div><div class="bar-track"><div class="bar-fill" style="width:45%"></div></div><div class="bar-pct">45%</div></div>
+    <div class="bar-callout">Of schools implementing this, <strong>30%</strong> started thanks to CCSPP funds.</div>
+  </div>
+</div>
+
+<div class="chart-card">
+  <div class="chart-head">
+    <div>
+      <p class="chart-title">Growth among Cohort 1 schools over four years</p>
+      <p class="chart-sub">Percent of Cohort 1 schools implementing each practice</p>
+    </div>
+    <div class="chart-legend"><span><i class="year1"></i>Year 1</span><span><i></i>Year 4</span></div>
+  </div>
+  <div class="bar-list">
+    <div class="bar-group">
+      <div class="bar-label">Programs and practices that teach socioemotional skills</div>
+      <div>
+      <div class="bar-pair-row"><div class="bar-track"><div class="bar-fill year1" style="width:88%" title="Year 1: 88%"></div></div><div class="bar-pct">88%</div></div>
+      <div class="bar-pair-row"><div class="bar-track"><div class="bar-fill" style="width:93%" title="Year 4: 93%"></div></div><div class="bar-pct">93%</div></div>
+      </div>
+    </div>
+    <div class="bar-group">
+      <div class="bar-label">Community-based curriculum, pedagogy, and projects</div>
+      <div>
+      <div class="bar-pair-row"><div class="bar-track"><div class="bar-fill year1" style="width:45%" title="Year 1: 45%"></div></div><div class="bar-pct">45%</div></div>
+      <div class="bar-pair-row"><div class="bar-track"><div class="bar-fill" style="width:63%" title="Year 4: 63%"></div></div><div class="bar-pct">63%</div></div>
+      </div>
+    </div>
+  </div>
+  <p class="chart-note">Percentages refer to the share of schools reporting implementation.</p>
+</div>
+```
+
+[[Explore supports data](WCFSI.qmd)]{.explore-link}
+:::
+
+::: learn-section
+### What goals are community schools prioritizing?
+
+In Year 4, top school-level goal categories included:
+
+```{=html}
+<div class="bar-list">
+  <div class="bar-row"><div class="bar-label">Family &amp; community engagement</div><div class="bar-track"><div class="bar-fill" style="width:53%"></div></div><div class="bar-pct">53%</div></div>
+  <div class="bar-row"><div class="bar-label">Academic achievement &amp; learning</div><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div><div class="bar-pct">40%</div></div>
+  <div class="bar-row"><div class="bar-label">Attendance</div><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div><div class="bar-pct">34%</div></div>
+  <div class="bar-row"><div class="bar-label">Social-emotional well-being</div><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div><div class="bar-pct">34%</div></div>
+</div>
+```
+
+Schools are identifying a range of priorities, beyond academics. Half of CCSPP grantees indicated that they are using locally developed metrics to track progress in their school specific goals.
+
+[[Explore school goals](Goals%20and%20Actions.qmd)]{.explore-link}
+:::
+
+::: learn-section
+### Improving School Climate
+
+CCSPP schools focus on School Climate as part of their whole-child approach and many of them also measure progress in this area to determine how safe, supportive and connected students, families and staff feel in their school environment. Most schools also report positive change since implementing CCSPP: 80% agree that their school climate has improved since beginning CCSPP implementation.
+
+[[Explore school climate data](school-climate/school-climate-reported-improvements.qmd)]{.explore-link}
+:::
+
+::: learn-section
+### Building Systems of Support
+
+In Year 4, approximately 80% of LEAs reported supporting schools to access and use data, coordinating with County Offices of Education (COEs), and engaging with R-TACs to a large or moderate extent to establish a system of support. Establishing a system-level problem-solving structure and learning groups focused on community-based pedagogy were only common for approximately 65% of LEAs.
+
+[[Explore systems-of-support data](system-level-analysis.qmd)]{.explore-link}
+:::
+:::::::::
 
 <details>
 

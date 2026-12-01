@@ -4,10 +4,9 @@ pagetitle: "Capacity Based Strategies: Site-Level"
 ---
 
 ::: hero-banner
-# Are CCSPP grantees building their capacity to implement the approach?
-
-## Overview of *Capacity Building Strategies* in Year 3
+# Are CCSPP grantees building their capacity to implement community schools?
 :::
+
 
 ::: column-margin
 ### Resources
@@ -18,8 +17,7 @@ pagetitle: "Capacity Based Strategies: Site-Level"
 
 <summary>Rubrics</summary>
 
--   [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
-
+- [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
 
 </details>
 
@@ -29,30 +27,78 @@ pagetitle: "Capacity Based Strategies: Site-Level"
 
 <summary>Self-Assessments</summary>
 
--   [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
+- [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
 
--   [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
+- [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
 
--   [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
+- [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
 
 </details>
 :::
 
-The Capacity-Building Strategies (CBS) section of the APR assesses how grantees are developing the core organizational, relational, and leadership capacities needed to implement and sustain the community school strategy. The questions focus on key strategies that support coherent, long-term systems change rather than isolated programming.
+## Overview of Year 4 (SY 2025-26) Progress
 
-Overall, Year 3 APR data indicates that CCSPP grantees are making progress in developing the skills and knowledge to implement the community schools strategy. Across the 5 CBSs, we find that Strategic Community Partnership has the highest percentage of grantees with a self rating of being in the "Transforming" phase at 14%. For three CBSs—Sustaining Staff and Resources, Strategic Community Partnerships, and Collaborative Leadership—there are more schools identifying in the Engaging phase than Visioning. This pattern suggests that many grantees have moved beyond initial planning and are actively implementing core structures and practices in these areas, with full, system-level integration still in progress for most grantees. For Shared Commitment, Understanding, and Priorities, and Centering Community-Based Learning, there are more grantees in the Visioning phase than the Engaging phase. This findings indicates that while grantees are building shared understanding and exploring community-based approaches, these strategies may require additional time, support, and infrastructure to translate vision into sustained practice.
+The Capacity-Building Strategies (CBS) are crucial for enhancing the readiness and capability of all interest-holders and empowering them with the knowledge, skills, resources, and support to successfully translate the promise of Community Schools into practice. Grounded in the California Community Schools Framework, these strategies provide a roadmap for putting its pillars, key conditions for learning, cornerstone commitments, and proven practices into action.
+
+The CBS are organized into three progressive phases of implementation: Visioning, Engaging, and Transforming. Together, these phases describe how schools build their capacity to implement and sustain community schooling practices.
+
+Most schools are advancing in their implementation. In Year 4, more than 70% of CCSPP schools reported reaching the Engaging or Transforming phases across most capacity-building strategies.
+
+Strategic Community Partnerships show the greatest progress towards transformation. Approximately 20% (one in five) of CCSPP schools are expanding access to services through well-established partnerships.
+
+Community based learning remains an area of growth. Cohort 1 schools have demonstrated steady progress, with 62% reaching the Engaging phase and 18% reaching the Transforming phase. Additional findings on this strategy are presented below.
 
 ```{=html}
-<div class='tableauPlaceholder' id='viz1770257142799' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CBS_YearbyYeardisplay&#47;CapacityBuildingStrategies&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CCSPPAPR_CBS_YearbyYeardisplay&#47;CapacityBuildingStrategies' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CBS_YearbyYeardisplay&#47;CapacityBuildingStrategies&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1770257142799');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1177px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<div class='tableauPlaceholder' id='viz1790878585644' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CBS_YearbyYeardisplay_2526&#47;CapacityBuildingStrategies&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CCSPPAPR_CBS_YearbyYeardisplay_2526&#47;CapacityBuildingStrategies' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CBS_YearbyYeardisplay_2526&#47;CapacityBuildingStrategies&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1790878585644');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1177px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
 ```
 
-::: hero-banner
-# Year 1-3 Trends
-:::
+## How schools track their CBS progress
 
-A closer look at Cohort 1 site-level implementation grantees (Year 1 = 450 schools; Year 2 = 431 schools; Year 3 = 435 schools) across the three years of implementation reveal that grantees are moving from the Visioning to Engaging phase of implementation, and from the Engaging to Transforming phase. Cohort 1 grantees have achieved great successes in several CBSs. Nearly one in three Cohort 1 grantees (32.4%) self-reported as being in the Transforming phase in Strategic Community Leadership in Year 3, compared to 14% in Year 1. The percentage of grantees in Visioning have decreased significantly. For instance, while 62% of grantees considered themselves in the Visioning phase in Year 1 for Centering Community-Based Learning, this percentage lowered to only 27.4% in Year 3. Taken together, these shifts indicate that Cohort 1 grantees are steadily advancing from early planning toward deeper and more sustained implementation of key community school strategies over time.
+In Year 4, schools considered approximately half of the available evidence sources to assess their phase of implementation. Collaborative Leadership had the highest average number of evidence sources used (7 of 13 available). Schools reporting more advanced implementation of a CBS also used more evidence sources, on average, to assess their phase of implementation. For example, Cohort 1 schools in the Transforming phase of Collaborative Leadership used an average of 8.75 evidence sources to assess their implementation, approximately three more than schools in the Visioning phase.
+
+![](../images/capacity-building-strategies/cbs-average-evidence-sources.png){fig-align="center"}
+
+## Average growth over time for the CBS
+
+Community Schools are dynamic and seek to continuously evolve and grow, and thus perpetual reflection informs each phase of growth and development across these five strategies. CCSPP schools have continued developing the core organizational, relational, and leadership capacities needed to implement and sustain the community school strategy.
+
+In Year 4, Cohort 1 showed the greatest average growth in Collaborative Leadership (0.17) and Strategic Partnerships (0.17), closely followed by Community Based Learning (0.16). Cohort 2 experienced its greatest growth in Strategic Partnerships (0.41), while Cohort 3 showed the greatest growth in Shared Commitment, Understanding and Priorities (0.49).
 
 ```{=html}
 
-<div class='tableauPlaceholder' id='viz1769881465058' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CapacityBuildingStrategies&#47;CapacityBuildingStrategies2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CCSPPAPR_CapacityBuildingStrategies&#47;CapacityBuildingStrategies2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPAPR_CapacityBuildingStrategies&#47;CapacityBuildingStrategies2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1769881465058');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1027px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<div class='tableauPlaceholder' id='viz1790878713804' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPCBS_CBS_overtime_25-26&#47;CapacityBuildingStrategies2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CCSPPCBS_CBS_overtime_25-26&#47;CapacityBuildingStrategies2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPCBS_CBS_overtime_25-26&#47;CapacityBuildingStrategies2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1790878713804');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1027px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+```
+
+## School-level trajectories for the CBS
+
+Because change is complex, schools are not expected to progress in the capacity building strategies in a straight line. Schools may return to earlier strategies, adjust their approach, and move through the stages in different ways, depending on their needs and context. This process is often ongoing and flexible.
+
+Despite these varied pathways, schools are demonstrating growth. During their first year of implementation (SY 2024–25 to SY 2025–26), 39–50% of Cohort 3 schools advanced in their phase of growth and development across the capacity-building strategies.
+
+Schools in other cohorts also improved consistently in their implementation of the capacity-building strategies.
+
+```{=html}
+
+<div class='tableauPlaceholder' id='viz1790878751308' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPCBS_schooldisplay_alternative&#47;CapacityBuildingStrategies2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CCSPPCBS_schooldisplay_alternative&#47;CapacityBuildingStrategies2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CC&#47;CCSPPCBS_schooldisplay_alternative&#47;CapacityBuildingStrategies2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1790878751308');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1277px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+```
+
+## Understanding High Implementation of the CBS: Community-Based Learning (CBL)
+
+Community-Based Learning (CBL) builds on the rich, diverse cultural and linguistic backgrounds of students, families, and educators. CBL is powerful instruction that increases student engagement by connecting classroom learning to real-life experiences and issues that are relevant to students’ lives and communities, improving their sense of ownership and agency.
+
+The visualization below examines schools in the “Transforming” phase for CBL, in which schools report having “embedded community-based learning into daily instruction, with culturally affirming practices, meaningful assessments, and regular public sharing of school work”.
+
+Schools in the Transforming phase of CBL report stronger implementation of related learning practices and higher levels of student engagement. Across all cohorts, several findings stand out:
+
+- **Greater implementation of related learning practices.** Schools in the Transforming phase have higher implementation of key whole-child supports such as project-based learning (71%), community-based curriculum (71%), culturally sustaining curriculum (80%) and personalized learning plans (70%). In addition, more than half of these schools are implementing performance assessments (58%) and have an advisory system (61%). In contrast, less than a third of schools in the visioning phase for CBL are implementing these types of supports.
+
+- **Higher student engagement.** Almost half of the schools in the Transforming phase for CBL (47%) are engaging their students at a high level (75-100%), while only a third of schools in the Visioning phase are doing so.
+
+- **More approaches to engaging students.** Schools in the Transforming phase reported using one additional student engagement process, on average, compared with schools in other phases. More than half reported conducting regular student interviews (52%) and focus groups (61%).
+
+- **More advanced implementation across other capacity-building strategies.** Among schools in the Transforming phase of CBL, 57–69% also reported reaching the Transforming phase in other capacity-building strategies, depending on the strategy.
+
+```{=html}
+
+<div class='tableauPlaceholder' id='viz1791910832532' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CB&#47;CBSExploration&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CBSExploration&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CB&#47;CBSExploration&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1791910832532');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1577px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
 ```

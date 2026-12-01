@@ -1,6 +1,9 @@
 ---
 title: ""
 pagetitle: "Capacity Based Strategies: LEA-Level"
+fig-cap-location: top
+crossref:
+  title-delim: "."
 ---
 
 ```{=html}
@@ -25,8 +28,6 @@ pagetitle: "Capacity Based Strategies: LEA-Level"
 
 ::: hero-banner
 # Are LEA-Level CCSPP grantees building their capacity to implement the approach?
-
-## Overview of *Capacity Building Strategies, LEA-level* in Year 3
 :::
 
 ::: column-margin
@@ -38,7 +39,7 @@ pagetitle: "Capacity Based Strategies: LEA-Level"
 
 <summary>Rubrics</summary>
 
--   [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
+- [CBS - English](https://drive.google.com/file/d/1DP7RyhAVxTFmHMCD0gwekij5-J-h7BR9/view){target="_blank"}
 
 </details>
 
@@ -48,55 +49,193 @@ pagetitle: "Capacity Based Strategies: LEA-Level"
 
 <summary>Self-Assessments</summary>
 
--   [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
+- [LEA - English](https://docs.google.com/forms/d/e/1FAIpQLSdcH3LNxkDwyvIk_gppRtpNWwfiOEIjXn0z5QTgOqBknGu_lQ/viewform){target="_blank"}
 
--   [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
+- [Site - English](https://docs.google.com/forms/d/e/1FAIpQLSc5DZgLk-vQy-woKBKLm49a4QzHU9YAFCF1oBO0h-w63NDepA/viewform?usp=send_form){target="_blank"}
 
--   [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
+- [Site - Spanish](https://docs.google.com/document/d/1Zg2EU0CJ4ka5Bm2RTd6Dy4XGqrpqrelE/edit?usp=sharing&ouid=100302755592707449375&rtpof=true&sd=true){target="_blank"}
 
 </details>
 :::
 
-In the Year 3 APR (2024–25), LEAs across all three cohorts self-assessed their phase of growth—Visioning, Engaging, or Transforming—across the five Capacity-Building Strategies (CBSs). Overall, the distributions align with a developmental progression across cohorts: Cohort 1 is most consistently in Engaging (and shows the largest Transforming shares), Cohort 2 reflects a mix but remains predominantly in Engaging, and Cohort 3 is primarily in Visioning across all strategies, consistent with being the newest cohort.
+## Overview of *Capacity-Building Strategies* at the LEA Level in Year 4
 
-Across strategies, Cohort 1 reports strong concentrations in Engaging (e.g., Shared Commitment, Understanding, and Priorities at 77% Engaging; Sustaining Staff and Resources at 76% Engaging) and shows the highest Transforming shares, particularly in Strategic Community Partnerships (22% Transforming). Cohort 2 follows a similar pattern but with slightly more Visioning and lower Transforming. In contrast, Cohort 3 reports majority Visioning across all five strategies (ranging from 46% to 62% Visioning), indicating that many LEAs are still establishing foundational conditions for implementation; Transforming remains minimal across Cohort 3 (2%–7%).
+The Capacity-Building Strategies (CBS) are crucial for enhancing the readiness and capability of all interest-holders and empowering them with the knowledge, skills, resources, and support to successfully translate the promise of Community Schools into practice. Grounded in the California Community Schools Framework, these strategies provide a roadmap for putting its pillars, key conditions for learning, cornerstone commitments, and proven practices into action.
 
-## Cohorts 1-3, Year 3
+At the LEA level, the CBS describe the organizational, relational, and leadership capacities needed to enable and sustain community school transformation across school sites. The CBS are organized into three progressive phases of implementation: Visioning, Engaging, and Transforming.
 
-![](/images/LEA/cbs-y3-all-cohorts-new-colors.png)
+In Year 4, we found that most LEAs are advancing in their implementation. More than 85% of Cohort 1 and Cohort 2 LEAs reported reaching the Engaging or Transforming phases in four of the five Capacity-Building Strategies. Cohort 1 LEAs reported the most advanced implementation, with the largest proportion reaching Transforming across all five strategies.
 
-## Shared Commitment, Understanding, and Priorities
+Strategic Community Partnerships show the greatest progress towards transformation. Consistent with school-site findings, Strategic Community Partnerships had the largest proportion of LEAs reporting Transforming across all four cohorts. More than one-third of Cohort 1 (35.7%) and Cohort 2 (33.3%) LEAs reported reaching this phase, compared with 18.1% of Cohort 3 and 11.1% of Cohort 4 LEAs.
 
-Shared Commitment, Understanding, and Priorities shows one of the largest shifts from Year 2 to Year 3, with Visioning declining sharply (from 59% to 19%) and Engaging increasing to 72%, alongside modest growth in Transforming (from 4% to 7%). This pattern suggests that most LEAs have moved beyond defining priorities toward actively aligning stakeholders around shared goals, though full institutionalization remains limited. LEAs emphasized the role of advisory structures and feedback loops that distribute ownership for establishing priorities. For example, one LEA described how feedback structures supported both belonging and academic partnership: “By listening and responding to feedback, from all stakeholders through surveys, focus groups and interviews, participation in advisory councils, and providing opportunities for student voice to be amplified, our sites have become a hub of belonging and academic partnership.”
+Community-based learning remains an area of growth. Cohort 1 LEAs have demonstrated progress, with approximately 55% reaching the Engaging phase and 16% reaching the Transforming phase. However, across all four cohorts, Centering Community-Based Learning had the largest proportion of LEAs reporting Visioning, ranging from 27% in Cohort 2 to 61% in Cohort 4. This pattern is consistent with school-site findings.
 
-## Collaborative Leadership
-
-Collaborative Leadership shows a substantial shift from Year 2 to Year 3, with Visioning declining from 68% to 24% and Engaging increasing from 40% to 66%, alongside modest growth in Transforming (from 4% to 8%). These changes indicate that many LEAs have moved from planning collaborative structures toward more consistent, shared leadership practices, even as relatively few report fully transformed leadership systems. LEA narratives emphasized the role of cross-role leadership teams, regular meeting routines, and shared use of data to support coordinated decision-making. For example, one LEA noted that “through shared leadership teams, professional development efforts, and cross-agency collaboration, our district is building a sustainable foundation for student-centered, community-embedded support systems.”
-
-## Sustaining Staff and Resources
-
-Sustaining Staff and Resources demonstrates a strong consolidation in the Engaging phase. Visioning declines sharply from 49% to 17%, while Engaging increases from 60% to 74%, and Transforming grows from 3% to 7%. These shifts indicate that most LEAs have moved beyond planning toward actively staffing, coordinating, and resourcing whole-child supports, though long-term sustainability remains an emerging area. LEAs frequently cited the importance of dedicated coordination roles and infrastructure investments to support implementation. As one LEA observed, “the need to pursue additional funding opportunities is critical to ensure the sustainability of key positions beyond the duration of the CCSPP grant.”
-
-## Strategic Community Partnerships
-
-Strategic Community Partnerships stands out as the most advanced capacity-building strategy. From Year 2 to Year 3, Visioning declines from 47% to 12%, Engaging increases from 55% to 72%, and Transforming rises from 10% to 14%—the highest Transforming share across all strategies. This distribution suggests that partnerships are increasingly embedded as core mechanisms for addressing barriers to learning rather than peripheral supports. LEAs frequently highlighted partnerships that expanded access to mental health services, basic needs supports, and family resources. For example, one LEA described how it “strengthened its wraparound services by creating a dedicated counseling space and maintaining an on-site food pantry, clothing closet, and hygiene supply distribution system.”
-
-## Centering Community-Based Learning
-
-Centering Community-Based Learning shows meaningful growth toward Engaging (40% to 58%) and a decrease in Visioning (63% to 37%) from Year 2 to Year 3, though it remains more Visioning-heavy than other strategies in Year 3. LEA narratives suggest that this is less about the perceived value of community-connected learning and more about implementation conditions that determine consistency and equity at scale. A recurring challenge is that these opportunities depend on consistent student participation, which is undermined when attendance is unstable and when students face barriers such as transportation or competing family obligations. One LEA summarized the linkage between attendance and access to programming: “These approaches have contributed to gradual declines in chronic absenteeism rates, which directly impacts students’ access to the full breadth of academic and enrichment programming.” LEAs also noted capacity constraints—staffing coverage, scheduling, and space—that limit how many students can be served and how reliably programs can run across the year.
-
-::: hero-banner
-# Insights by Cohort
+::: fig-caption
+LEA self-assessments across all five CBSs and all four cohorts in 2025-26.
 :::
 
-For Cohort 1 LEAs, the Year 2 to Year 3 APR data suggests continued movement from early planning into deeper implementation across most of the five capacity-building strategies, with a noticeable rise in the Engaging phase in several areas. For example, the Engaging share increases from 2023–24 to 2024–25 in Shared Commitment, Understanding, and Priorities (24% to 33%), Collaborative Leadership (18% to 31%), Sustaining Staff and Resources (26% to 32%), and Strategic Community Partnerships (23% to 30%). At the same time, Transforming remains relatively small across strategies, with the clearest presence in Strategic Community Partnerships (9% in both years) and some growth in Sustaining Staff and Resources (2% to 6%). Centering Community-Based Learning stands out as the one area where Transforming is limited and declines (7% to 2%), even as Engaging increases (19% to 27%), indicating that instructional-core shifts may still be developing more slowly than other system-building efforts.
+![](/images/LEA/cbs-cohorts-1-4-yr4.png){fig-align="center" fig-alt="LEA self-assessments across all five CBSs and all four cohorts in 2025-26."}
 
-::: panel-tabset
-## Cohort 1
+## How LEAs track their CBS progress
 
-![](/images/LEA/cbs-cohort-1-new-colors.png)
+As part of the APR self-assessment process, LEAs identify the sources of evidence they use to assess their phase of implementation across each of the five Capacity-Building Strategies. These data offer insights into how LEAs document their progress and draw on evidence to reflect on their implementation of the community schools strategy.
 
-## Cohort 2
+LEAs reported drawing on a range of evidence to assess their progress. Surveys (91.9%) and meeting minutes (89.8%) were frequently used to assess Shared Commitment, Understanding, and Priorities, while meeting minutes (91.8%) and student and family interviews (68.8%) informed assessments of Collaborative Leadership. Job descriptions (85.2%) and professional learning (80.9%) were frequently referenced when assessing Sustaining Staff and Resources, and partnership agreements (90.5%) were the most frequently identified source of evidence for Strategic Community Partnerships.
 
-![](/images/LEA/cbs-cohort-2-new-colors.png)
+There is an opportunity to expand the types of evidence LEAs use to assess their progress. While LEAs frequently referenced school climate surveys (86.2%) and attendance and engagement data (80.2%) to assess Community-Based Learning, considerably fewer drew on performance assessments (22.3%) or exhibition rubrics and student portfolios (15.9%). Similarly, only 36.0% referenced long-term funding plans when assessing sustainability, and only 33.1% referenced impact summaries when assessing strategic partnerships. These findings highlight an opportunity to complement evidence of the structures and practices established to support implementation with evidence of their sustainability and how they are shaping the experiences and outcomes of students and families.
+
+::: fig-caption
+Selected evidence used to judge CBS growth phases
 :::
+
+```{=html}
+<style>
+/* LEA evidence-by-strategy chart: HTML version of Dandan's charts */
+.ev-chart { color: #263238; margin: 0.5rem 0 0.25rem; }
+.ev-select { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; margin-bottom: 12px; flex-wrap: wrap; }
+.ev-select select { max-width: 100%; padding: 4px 8px; border: 1px solid #ced4da; border-radius: 4px; font-size: 0.9rem; }
+.ev-kicker { font-size: 0.78rem; color: #52616a; margin: 0; }
+.ev-title { font-weight: 700; font-size: 1rem; margin: 2px 0 10px; }
+.ev-row, .ev-axis { display: grid; grid-template-columns: minmax(160px, 42%) 1fr; gap: 12px; align-items: center; }
+.ev-row { margin: 7px 0; }
+.ev-label { text-align: right; font-size: 0.85rem; line-height: 1.25; }
+.ev-area { position: relative; height: 22px; }
+.ev-plot { position: absolute; top: 0; bottom: 0; left: 0; right: 115px;
+  background: linear-gradient(to right, #dde4e8 1px, transparent 1px) 0 0 / 25% 100%;
+  border-right: 1px solid #dde4e8; }
+.ev-bar { position: absolute; left: 0; top: 2px; bottom: 2px; background: #2774AE; }
+.ev-val { position: absolute; top: 50%; transform: translateY(-50%); margin-left: 6px; font-size: 0.8rem; white-space: nowrap; }
+.ev-ticks { position: relative; height: 16px; margin-right: 115px; font-size: 0.75rem; color: #52616a; }
+.ev-ticks span { position: absolute; transform: translateX(-50%); }
+.ev-axis-title { text-align: center; font-size: 0.8rem; margin-right: 115px; margin-top: 2px; }
+.ev-note { font-size: 0.75rem; color: #52616a; margin-top: 10px; line-height: 1.4; }
+@media (max-width: 575.98px) {
+  .ev-row, .ev-axis { grid-template-columns: 1fr; gap: 2px; }
+  .ev-label { text-align: left; }
+  .ev-axis > :first-child { display: none; }
+}
+</style>
+<div class="ev-chart">
+  <label class="ev-select">CBS Strategy:
+    <select id="ev-strategy" aria-controls="ev-body">
+      <option value="0">Shared Commitment, Understanding and Priorities</option>
+      <option value="1">Centering Community-Based Learning</option>
+      <option value="2">Collaborative Leadership</option>
+      <option value="3">Sustaining Staff and Resources</option>
+      <option value="4">Strategic Community Partnerships</option>
+    </select>
+  </label>
+  <p class="ev-kicker">2025–26 LEA APR | Evidence referenced by LEAs</p>
+  <div id="ev-body" aria-live="polite"></div>
+  <div class="ev-axis">
+    <div></div>
+    <div>
+      <div class="ev-ticks"><span style="left:0%">0%</span><span style="left:25%">25%</span><span style="left:50%">50%</span><span style="left:75%">75%</span><span style="left:100%">100%</span></div>
+      <div class="ev-axis-title">Percent of responding LEAs</div>
+    </div>
+  </div>
+  <p class="ev-note">Source: 2025–26 LEA APR. These items were asked of multi-school LEAs (284 eligible). Bars show the number and percentage selecting each option among LEAs answering that item (n = 282–284). Multiple selections were allowed; percentages do not sum to 100%. All options are shown in descending order within each strategy. Selections identify evidence LEAs reported referencing; they do not establish the quality of that evidence. Other denotes the write-in option. LCAP = Local Control and Accountability Plan; SPSA = School Plan for Student Achievement; MTSS = Multi-Tiered System of Supports.</p>
+</div>
+<script>
+(function () {
+  const DATA = [{"s": "Shared Commitment, Understanding and Priorities", "n": 283, "items": [["Surveys", 260, 91.9], ["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 254, 89.8], ["Needs and assets assessment tools or participation rates", 209, 73.9], ["Outreach materials", 202, 71.4], ["Interview or focus group data from school staff", 200, 70.7], ["Interview or focus group data from students and/or families", 196, 69.3], ["Baseline data dashboard or data snapshot showing initial metrics tied to priorities", 151, 53.4], ["LCAP alignment crosswalk showing integration", 136, 48.1], ["Capacity-Building Strategies Self-Assessment Tool", 130, 45.9], ["Findings report and presentation materials from the needs and assets assessment (slides and summaries shared publicly)", 115, 40.6], ["Protocols used to create a shared vision or graphic representation of the vision", 87, 30.7], ["Other evidence (write-in option)", 51, 18.0]]}, {"s": "Centering Community-Based Learning", "n": 283, "items": [["School climate surveys", 244, 86.2], ["Family and community engagement or attendance", 241, 85.2], ["Student engagement or attendance rates", 227, 80.2], ["Professional development or training sessions", 208, 73.5], ["Needs and assets assessment results", 195, 68.9], ["Community learning tours and/or home visits", 140, 49.5], ["Capacity-Building Strategies Self-Assessment Tool", 120, 42.4], ["Unit plans or lesson plans", 107, 37.8], ["Family or community feedback forms on learning exhibitions or showcases (evidence of reciprocity)", 70, 24.7], ["Site-specific framework for community-based teaching that elevates community assets", 64, 22.6], ["Performance assessments highlighting classroom–community connections", 63, 22.3], ["Other evidence (write-in option)", 47, 16.6], ["Student exhibition rubrics or portfolios showing authentic assessments tied to community-based learning", 45, 15.9]]}, {"s": "Collaborative Leadership", "n": 282, "items": [["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 259, 91.8], ["Survey data", 221, 78.4], ["Team workplans and agendas", 207, 73.4], ["Direct input from school staff through interviews or focus groups", 202, 71.6], ["Direct input from students and/or families through interviews or focus groups", 194, 68.8], ["Planning documents", 190, 67.4], ["Guiding documents, vision statements, or decision-making protocols", 174, 61.7], ["Formal agreements", 142, 50.4], ["Team mapping", 127, 45.0], ["Engagement with policymakers or external partners (e.g., local government or advocacy groups)", 125, 44.3], ["Capacity-Building Strategies Self-Assessment Tool", 123, 43.6], ["Committee by-laws", 78, 27.7], ["Other evidence (write-in option)", 46, 16.3]]}, {"s": "Sustaining Staff and Resources", "n": 283, "items": [["Community school-aligned job descriptions", 241, 85.2], ["Professional development or training sessions", 229, 80.9], ["Council or committee meeting minutes (e.g., School Site Council, English Learner Advisory Committee, steering committee)", 228, 80.6], ["Teacher and staff surveys (e.g., school climate surveys)", 217, 76.7], ["Processes for budget transparency", 190, 67.1], ["Roles and responsibilities document with a process for ongoing revision", 189, 66.8], ["Professional learning calendar and participation records specific to community school practices", 132, 46.6], ["Capacity-Building Strategies Self-Assessment Tool", 122, 43.1], ["Cross-plan alignment chart showing how the community school plan integrates into SPSA, MTSS, and LCAP", 115, 40.6], ["Data on staff/teacher retention or vacancy rates", 103, 36.4], ["Long-term funding plan or sustainability roadmap developed with the LEA", 102, 36.0], ["Staff visioning documents (e.g., graphic representations or design protocols)", 98, 34.6], ["Other evidence (write-in option)", 39, 13.8]]}, {"s": "Strategic Community Partnerships", "n": 284, "items": [["Contract agreements, memoranda of understanding (MOUs), or service delivery applications", 257, 90.5], ["Partners’ participation in school events", 251, 88.4], ["School climate surveys", 240, 84.5], ["Feedback from existing service providers and partners", 195, 68.7], ["Increased reports of student and family well-being", 186, 65.5], ["Service utilization rates", 152, 53.5], ["Capacity-Building Strategies Self-Assessment Tool", 119, 41.9], ["Partnership impact summaries or evaluation reports (showing service utilization, outcomes, and satisfaction)", 94, 33.1], ["Partnership evaluations", 86, 30.3], ["Annual partnership reflection reports or improvement plans based on review data", 63, 22.2], ["Other evidence (write-in option)", 40, 14.1]]}];
+  const sel = document.getElementById("ev-strategy");
+  const body = document.getElementById("ev-body");
+  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+  function draw() {
+    const d = DATA[+sel.value];
+    let h = `<p class="ev-title">${esc(d.s)} (n = ${d.n})</p>`;
+    for (const [label, count, pct] of d.items) {
+      h += `<div class="ev-row"><div class="ev-label">${esc(label)}</div>` +
+           `<div class="ev-area"><div class="ev-plot">` +
+           `<div class="ev-bar" style="width:${pct}%"></div>` +
+           `<span class="ev-val" style="left:${pct}%">${count}/${d.n} (${pct.toFixed(1)}%)</span>` +
+           `</div></div></div>`;
+    }
+    body.innerHTML = h;
+  }
+  sel.addEventListener("change", draw);
+  draw();
+})();
+</script>
+```
+
+## Growth over time for the CBS at the LEA level
+
+Three years of APR data (2023–24 through 2025–26) allow us to examine changes in LEAs’ self-assessments across the five Capacity-Building Strategies. For Cohort 1, these data capture the second through fourth years of implementation; for Cohort 2, they capture the first through third years of implementation. Across both cohorts, the findings reveal a substantial shift from Visioning toward Engaging and, increasingly, Transforming, although the pace of implementation varies across the five strategies.
+
+### Longitudinal trends for Cohort 1
+
+Now in their fourth year of implementation, Cohort 1 LEAs demonstrate considerable progress across the five CBS. Three findings stand out:
+
+- **Fewer LEAs report being in the Visioning phase.** Between 2023–24 and 2025–26, the percentage of LEAs reporting Visioning declined from 37.5% to 7.1% for Shared Commitment, Understanding, and Priorities; from 41.7% to 10.9% for Collaborative Leadership; and from 25.0% to 3.6% for Strategic Community Partnerships.
+- **An increasing percentage of LEAs report reaching Transforming.** Notable increases occurred in Shared Commitment, Understanding, and Priorities (8.3% to 28.6%), Sustaining Staff and Resources (4.2% to 23.2%), and Strategic Community Partnerships (18.8% to 35.7%). These findings suggest that a growing proportion of LEAs are embedding the structures and practices that support community school transformation.
+- **Centering Community-Based Learning remains an area of comparatively early implementation.** Although the percentage of LEAs reporting Visioning declined from 52.1% to 29.1%, only 16.4% reported reaching Transforming in 2025–26. This finding underscores the importance of continued attention to the LEA-level conditions that support instructional transformation across school sites.
+
+::: fig-caption
+Cohort 1 annual available-sample distributions. Changes may reflect both ratings and respondent composition.
+:::
+
+![](/images/LEA/cbs-cohort-1-yr4.png){fig-align="center" fig-alt="Cohort 1 annual available-sample distributions. Changes may reflect both ratings and respondent composition."}
+
+### Longitudinal trends for Cohort 2
+
+Now in their third year of implementation, Cohort 2 LEAs also demonstrate substantial progress across the five CBS, with particularly notable shifts in implementation phases between their second and third years.
+
+- **The percentage of LEAs reporting Visioning has declined substantially.** In their first year of implementation, approximately half or more of Cohort 2 LEAs reported being in Visioning across each of the five CBS. By their third year, fewer than 10% reported Visioning in four of the five strategies. Particularly notable declines occurred in Shared Commitment, Understanding, and Priorities (61.5% to 3.6%) and Collaborative Leadership (67.9% to 9.5%).
+- **A growing percentage of LEAs report reaching Transforming.** Between their second and third years of implementation, the percentage of LEAs reporting Transforming increased substantially for Strategic Community Partnerships (9.9% to 33.3%), Sustaining Staff and Resources (1.2% to 17.9%), and Collaborative Leadership (7.4% to 17.9%).
+- **LEAs are making progress in Centering Community-Based Learning, although few have reached Transforming.** Over three years, the percentage of LEAs reporting Visioning declined from 71.8% to 27.4%, while the percentage reporting Engaging increased from 26.9% to 67.9%. However, only 4.8% reported reaching Transforming, suggesting that while LEAs are increasingly engaged in supporting community-based learning, instructional transformation remains an important area for continued development.
+
+::: fig-caption
+Cohort 2 annual available-sample distributions. These are implementation years 1, 2, and 3 for Cohort 2.
+:::
+
+![](/images/LEA/cbs-cohort-2-yr4.png){fig-align="center" fig-alt="Cohort 2 annual available-sample distributions. These are implementation years 1, 2, and 3 for Cohort 2."}
+
+*Note: Findings are based on available valid LEA self-assessments in each reporting year. The number and composition of responding LEAs may vary across years. Changes reflect shifts in the distribution of reported implementation phases within each cohort rather than changes in individual LEAs’ implementation phases.*
+
+## Understanding Implementation of the CBS at the LEA Level
+
+*LEAs play a critical role in creating the conditions that enable and sustain community school transformation across school sites. The APR self-assessments and reflections offer insights into how LEAs are developing the organizational structures, policies, and practices needed to advance implementation across the five Capacity-Building Strategies.*
+
+### Shared Commitment, Understanding, and Priorities
+
+Across all four cohorts, the majority of LEAs reported reaching the Engaging phase, including more than 80% of Cohort 2 and Cohort 3 LEAs. Nearly one-third (28.6%) of Cohort 1 LEAs reported reaching Transforming. LEA reflections illustrate the importance of connecting the voices and priorities of individual school communities to districtwide planning and decision-making. Establishing structures that facilitate these connections helps build a shared commitment to community school transformation across the LEA rather than treating community schooling as an isolated initiative at individual schools. As one LEA described:
+
+> With respect to Shared Commitment, Understanding, and Priorities, the CCSPP enabled us to conduct structured focus groups with school staff, students, and families across sites, while establishing an LEA Steering Committee that now meets regularly.
+
+*— Cohort 4 LEA, Visioning*
+
+### Collaborative Leadership
+
+Engaging was the most frequently reported phase across all four cohorts, with 27.3% of Cohort 1 and 17.9% of Cohort 2 LEAs reporting Transforming. LEA reflections highlight how the community schools strategy can build on and strengthen existing governance structures rather than create parallel systems. By expanding opportunities for educational partners to participate in decision-making within established structures, LEAs can help embed collaborative leadership into the way schools and districts operate. One LEA described this approach:
+
+> Through Collaborative Leadership, we continued to strengthen shared decision-making structures such as School Site Councils, English Learner Advisory Councils, Community School committees, and site leadership teams.
+
+*— Cohort 2 LEA, Transforming*
+
+### Centering Community-Based Learning
+
+Consistent with school-site findings, Centering Community-Based Learning remains an area of comparatively early implementation. Even among Cohort 1 and Cohort 2 LEAs, more than one-quarter reported being in Visioning (29.1% and 27.4%, respectively). LEA reflections underscore that instructional transformation requires investments in educators’ professional capacity and the organizational conditions that support changes in practice. Providing staffing and dedicated time for educators to collaborate, innovate, and develop curriculum can help move community-based learning beyond the efforts of individual teachers toward a more coherent approach to teaching and learning across schools. As one LEA explained:
+
+> The CCSPP has provided the resources necessary for crucial support positions, along with time for educators to create, innovate, plan, and collaborate.
+
+*— Cohorts 1–3 LEA, Engaging*
+
+### Sustaining Staff and Resources
+
+The majority of LEAs across all four cohorts reported reaching Engaging, with nearly one-quarter (23.2%) of Cohort 1 LEAs reporting Transforming. LEA reflections highlight the importance of sustaining not only grant-funded positions but also the essential functions these positions serve. Community school transformation depends on the coordination, collaboration, and relationships that staff help develop across schools and communities. Institutionalizing these functions within existing school and district operations is central to sustaining the strategy beyond the grant period. One LEA captured this challenge:
+
+> Budget uncertainty and staffing stability remained sustainability concerns, especially when CCSPP-funded positions such as Community School Managers served as the connective link for coordinating partnership, services, and leadership teams.
+
+*— Cohorts 1–3 LEA, Engaging*
+
+### Strategic Community Partnerships
+
+Strategic Community Partnerships had the largest proportion of LEAs reporting Transforming across all four cohorts, including approximately one-third of Cohort 1 (35.7%) and Cohort 2 (33.3%) LEAs. LEA reflections illustrate how districts can move beyond supporting individual school partnerships to developing districtwide infrastructure for coordinating partnerships and connecting students and families to community resources. Establishing shared systems across school sites can help reduce fragmentation and expand equitable access to supports and opportunities. One LEA described its efforts to establish:
+
+> standardized partnership tracking; and QR-coded Resource Hubs at every campus connecting families to mental health, nutrition, housing, and postsecondary supports.
+
+*— Cohort 3 LEA, Transforming*
+
+*Note: Quotations from the 2025–26 APR were selected to illustrate implementation practices and challenges across the five CBS. They are illustrative examples rather than findings from a systematic analysis of all LEA narratives. Implementation phases reflect each LEA’s self-assessment for the strategy discussed.*

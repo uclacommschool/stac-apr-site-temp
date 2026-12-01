@@ -1,28 +1,160 @@
 ---
 title: ""
 pagetitle: "System Supports & Coordination"
+toc: true
+toc-title: "On this page"
+toc-location: right
+fig-cap-location: top
+crossref:
+  title-delim: "."
 ---
 
 ::: hero-banner
-# To what extent are LEAs engaging system-level activities to coordinate community school support?
-
-## Overview of System-level Supports and Coordination
+# How are sites, LEAs, COEs, and R-TACs working together to support community school implementation?
 :::
 
-In this section of the LEA-level APR, LEAs were asked about the systems-level infrastructure and coordination supports they have in place to advance community schools implementation. Specifically, LEAs reported the extent to which they engage in a set of systems-level coordination activities—such as learning and reflection through a steering committee/advisory council, policy alignment, data systems for continuous improvement, professional learning supports, sustainability planning, and coordination with external partners.
+## Overview of the *System of Support and Coordination* in 2025–26
 
-Across all 3 cohorts, most LEAs report developing systems to support school capacity to access, understand, and use data for continuous program improvement (82%–91% medium/large extent) and pursuing policy initiatives that align with and reinforce the shared vision for community schooling (77%–88% medium/large extent). Findings also show strong external coordination, particularly for newer cohorts: Cohort 2 and Cohort 3 report higher “large extent” engagement with R‑TACs and County Offices of Education than Cohort 1. One area that remains less developed across cohorts is establishing a structure for cross-sector problem-solving of system-level barriers, where only about half of LEAs report engaging in this work to medium/large extent—an important opportunity for strengthening system conditions that can sustain community school implementation over time. These findings demonstrate that LEAs are working to build system-wide infrastructures to support the capacity-building of interest-holders.
+Drawing on the 2025–26 Annual Progress Reports from 497 LEAs and 2,381 school sites, this section examines how California’s system of support is supporting community school implementation. Findings highlight the types of support provided, how LEAs and schools perceive the support they receive, and where additional technical assistance is needed. Together, these perspectives offer insights into how the statewide system of support can be strengthened to advance and sustain community school transformation.
 
-::: panel-tabset
-### Cohort 1
+## Systems-Level Activities Reported by LEAs
 
-![](/images/LEA/system-cohort-1.png)
-
-### Cohort 2
-
-![](/images/LEA/system-cohort-2.png)
-
-### Cohort 3
-
-![](/images/LEA/system-cohort-3.png)
+::: {.callout-note appearance="minimal" icon="false"}
+**LEA APR question:** *Please indicate the extent to which your LEA engages in the following systems-level activities to coordinate community school supports.*
 :::
+
+::: fig-caption
+Systems level activities reported by LEAs
+:::
+
+![](images/system-supports/sos-01-systems-activities.png){fig-align="center" fig-alt="Stacked bar chart of the extent to which LEAs engage in ten systems-level activities, from large extent to not applicable."}
+
+[LEA APR, systems-level activities; n=497 except policy alignment, n=496. Full response distributions include “not applicable.” Percentages reflect the proportion of LEA’s reporting the extent to which they engaged in each activity, ranging from “not at all” to “large extent.”]{.small .text-muted}
+
+LEAs reported considerable progress in supporting schools to access and use data (85.5%), coordinating with COEs (80.9%), and engaging with R-TACs (78.9%). Fewer reported establishing systems-level structures for collaborative problem-solving (64.4%) or facilitating learning groups focused on community-based pedagogy (68.0%) to a large or moderate extent. These findings suggest an opportunity to build on existing relationships and resources to strengthen LEAs’ capacity to support continuous improvement and instructional transformation across their schools.
+
+## LEA Support for School Site Implementation
+
+::: {.callout-note appearance="minimal" icon="false"}
+**LEA APR question:** *Share how you have been most effective in providing support to sites within your LEA in implementing the community schools strategy. Describe specific LEA policies, practices, structures or resources/supports that you feel have enabled successful implementation at your sites.*
+:::
+
+LEA narratives highlight the organizational structures and practices that support community school implementation across school sites. As illustrated, the most frequently identified themes were coordination and staffing (57.8%), collaborative leadership (55.7%), professional learning (54.8%), and funding and sustainability (51.6%). Peer learning was also identified as an important area of support (37.1%).
+
+::: fig-caption
+Themes in LEA support for school site implementation
+:::
+
+![](images/system-supports/sos-02-lea-support-themes.png){fig-align="center" fig-alt="Bar chart of themes in LEA narratives about supporting school site implementation."}
+
+[Analysis is based on 469 substantive LEA responses. Themes reflect both reported practices and planned activities. Responses may include multiple themes; percentages reflect the frequency with which each theme was identified, not the extent or quality of support provided.]{.small .text-muted}
+
+LEA narratives highlight the importance of connecting school teams to district leaders, departments, and resources. Regular facilitator meetings, individualized coaching, principal meetings, and coordination across departments were common approaches to supporting implementation. As one LEA explained,
+
+> This matters because implementation is strongest at sites where principals understand the strategy, empower their Community School Facilitator, and connect the work to existing site priorities.
+
+These accounts underscore the importance of building the capacity of both community school coordinators and site administrators.
+
+School-site narratives reinforced the value of ongoing LEA support that is responsive to school priorities. One school described regular meetings among staff and service providers, noting that
+
+> LEA representatives regularly attended site implementation meetings to provide guidance, coaching, and technical assistance aligned to our school’s goals and identified needs.
+
+Together, these accounts highlight the importance of establishing consistent structures for LEA support while remaining responsive to the needs and priorities of individual school communities.
+
+## School Feedback on LEA Support
+
+::: {.callout-note appearance="minimal" icon="false"}
+**School APR question:** *Share how your LEA has assisted you in implementing your community schools strategy. Describe specific LEA policies, practices, structures, or resources/supports that have enabled implementation. How can LEA support be strengthened to better support your site’s implementation efforts?*
+:::
+
+School-site narratives highlighted areas where LEAs could strengthen or continue their support for community school implementation. As illustrated, the most frequently identified themes were communication and collaboration (30.5%), data use and progress monitoring (29.1%), funding, sustainability, and operations (19.8%), and professional learning and coaching (19.7%).
+
+::: fig-caption
+Selected requests to strengthen or continue LEA support
+:::
+
+![](images/system-supports/sos-03-school-requests-lea.png){fig-align="center" fig-alt="Bar chart of selected themes in school requests to strengthen or continue LEA support."}
+
+[Analysis is based on 829 substantive responses, representing 34.8% of all school-site submissions. Responses may include multiple themes and reflect requests for both additional and continued support.]{.small .text-muted}
+
+Schools identified several ways LEAs could better support their implementation efforts, including shared tools for collecting and using data, clearer communication about expectations, dedicated time for collaboration, and professional learning responsive to the needs and experience of school staff. As one school explained,
+
+> Sites need practical ways to measure engagement, services, participation, student outcomes, and partner effectiveness without creating ten different spreadsheets that eventually become digital junk drawers.
+
+This feedback highlights the need for accessible and streamlined tools that help schools use data to inform continuous improvement.
+
+Schools also identified opportunities to strengthen district-level policies and practices, including clearer spending guidelines, more timely approvals and payments, and greater clarity about sustaining staff positions beyond the grant period. As one school noted,
+
+> It would be very beneficial to have more access to the budget to help inform our decisions as a site.
+
+These accounts underscore that supporting community school transformation requires not only professional learning and technical assistance but also attention to the district policies, processes, and structures that enable schools to implement and sustain the strategy.
+
+## School Priorities for Technical Assistance
+
+::: {.callout-note appearance="minimal" icon="false"}
+**School APR question:** *To inform the improvement of the CCSPP grant program and inform future technical assistance priorities, please select the three areas below you would be most interested in receiving technical assistance on to support your CCSPP goals and activities.*
+:::
+
+Community schools sustainability was the most frequently identified priority for technical assistance (49.0%), followed by family and community engagement (40.3%). Other key priorities included monitoring progress and developing data collection tools (31.7%), community-based learning (30.9%), and strategic partnerships and cross-systems coordination (29.1%).
+
+::: fig-caption
+School priorities for technical assistance
+:::
+
+![](images/system-supports/sos-04-school-ta-priorities.png){fig-align="center" fig-alt="Bar chart of the share of schools selecting each technical assistance priority."}
+
+[Percentages are based on 2,348 schools that selected at least one technical assistance priority. Of these, 2,088 selected exactly three priorities. Because schools could select multiple priorities, percentages do not sum to 100%. Response labels have been shortened for clarity.]{.small .text-muted}
+
+These priorities call for technical assistance that connects organizational capacity with what schools are trying to accomplish. Sustainability efforts, for example, can help schools develop the staffing, funding, and organizational structures needed to sustain family engagement and student supports. Assistance with data collection and use can help schools assess the reach of these efforts and inform continuous improvement. Community-based learning also warrants greater attention. Nearly one-third of schools identified it as a TA priority, while fewer LEAs reported establishing professional learning groups focused on community-based pedagogy. Although these are distinct measures, both findings point to an opportunity to strengthen support for instructional transformation.
+
+Forty-three schools selected “Other,” and 16 provided additional comments. These included requests for assistance with grant writing, family literacy, district collaboration, and navigating the APR. While limited in number, these responses identify additional opportunities for targeted support.
+
+## Regional Technical Assistance Center Support
+
+::: {.callout-note appearance="minimal" icon="false"}
+**LEA APR question:** *Share how your R-TAC has assisted you in implementing your community schools strategy. Describe specific R-TAC policies, practices, structures, or resources/supports that have enabled implementation. How can R-TAC support be strengthened to better support your site’s implementation efforts?*
+:::
+
+LEA narratives highlighted the important role R-TACs play in supporting community school implementation. The most frequently identified forms of support included professional learning (54.9%), peer learning networks and site visits (48.0%), individualized consultation (39.7%), and practical tools and reporting guidance (38.7%). The chart below summarizes the types of support LEAs received alongside areas where they would like additional assistance.
+
+::: fig-caption
+RTAC support received and requested by LEAs
+:::
+
+![](images/system-supports/sos-05-rtac-support.png){fig-align="center" fig-alt="Two-panel bar chart: themes in R-TAC support LEAs described as received, and themes in LEA requests to strengthen or continue R-TAC support."}
+
+[Note: Analysis is based on 204 substantive, optional LEA responses. Responses may include multiple themes and reflect requests for both additional and continued support. Panels are not a net service-gap measure.]{.small .text-muted}
+
+LEAs identified several priorities for strengthening R-TAC support, including peer learning and site visits (39.7%), tailored coaching (35.3%), practical tools and reporting alignment (30.9%), sustainability and fiscal guidance (30.4%), and data and evaluation support (27.9%). The overlap between support received and requested suggests that LEAs value many existing forms of assistance and see opportunities to deepen this work. For example, one LEA described how R-TAC coaching helped develop a shared tool for tracking implementation across four grants, illustrating how technical assistance can help LEAs align their efforts across initiatives.
+
+LEAs also highlighted the importance of making technical assistance accessible and responsive to local contexts. As one small, rural LEA explained,
+
+> R-TAC support could be strengthened for small and rural LEAs by offering shorter recorded trainings, concise written summaries, sample completed documents, and individual consultation appointments that do not require attendance at recurring meetings.
+
+Together, these findings highlight the importance of balancing regional opportunities for shared learning with targeted assistance that responds to LEAs’ stages of implementation, organizational capacity, and local contexts. They also point to an opportunity to strengthen existing professional learning and peer networks by providing ongoing support as LEAs and schools put what they learn into practice.
+
+## County Office of Education Support
+
+::: {.callout-note appearance="minimal" icon="false"}
+**LEA APR question:** *Share how your COE has assisted you in implementing your community schools strategy. Describe specific policies, practices, structures, or resources/supports that have enabled implementation. How can COE support be strengthened to better support your site’s implementation efforts?*
+:::
+
+LEA narratives highlighted the role COEs play in providing professional learning and connecting LEAs to local resources and partners. The most frequently identified forms of support included professional learning (46.3%), peer learning networks and site visits (32.6%), individualized consultation (27.4%), and practical tools and reporting guidance (15.4%). The chart below summarizes the types of support LEAs received alongside areas where they would like additional assistance.
+
+::: fig-caption
+COE support received and requested by LEAs
+:::
+
+![](images/system-supports/sos-06-coe-support.png){fig-align="center" fig-alt="Two-panel bar chart: themes in COE support LEAs described as received, and themes in LEA requests to strengthen or continue COE support."}
+
+[Note: Analysis is based on 175 substantive, optional LEA responses. Responses may include multiple themes and reflect requests for both additional and continued support.]{.small .text-muted}
+
+LEAs identified several priorities for strengthening COE support, including peer learning (32.6%), sustainability and fiscal guidance (28.0%), data and evaluation support (27.4%), tailored coaching (24.0%), and connections to community partners and services (13.1%). The narratives also highlighted the value of ongoing support, particularly for smaller LEAs. One single-school LEA described how professional learning followed by ongoing on-site assistance helped build local capacity, noting that
+
+> [The COE’s] engagement has helped reduce that isolation and strengthened our capacity to coordinate services, engage families, and align our work with the community schools framework.
+
+The narratives also underscored the important role COEs can play in facilitating strategic partnerships and cross-systems coordination. As one rural LEA explained,
+
+> Continued assistance with shared data definitions, countywide referral pathways, professional learning for Community School Site Coordinators and Wellness Coaches, and convening cross-sector partners would strengthen implementation.
+
+These findings point to an opportunity for COEs to build on their existing relationships and knowledge of local communities to strengthen collaboration across LEAs, public agencies, and community partners and develop the local infrastructure needed to sustain community school transformation.

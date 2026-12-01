@@ -5,44 +5,66 @@ pagetitle: "Engaging Educational Partners"
 
 ::: hero-banner
 # To what extent are schools engaging key interest-holders in community schools implementation?
-
-## Overview of *Engaging Educational Partners* in Year 3
 :::
+
+## Overview of *Engaging Educational Partners* in Year 4
 
 This section of the APR examines how community schools engage various interest-holder groups in the process of implementation. The questions focus on the depth and quality of engagement with individuals such as students, staff, families members, and community partners.
 
-Analysis of Year 3 APR data indicates that schools, across all three cohorts, were most successful in engaging administrators (87% at 75-100% engagement rate), certified staff (55% at 75-100% engagement rate), and classified staff (42% at 75-100% engagement rate) in community schools implementation. More than 60% of respondents also reported engaging 75-100% of community partners. While 6% of grantees in Year 3 indicated engaging students at a rate of 0%, longitudinal trends of Y1 through Y3 showed that engagement of students is increasing (see below).
+According to Year 4 APR data analysis, administrators show the highest engagement in community school development. In Year 4, 80% of schools reported high administrator engagement (75–100%), compared with 47% for certificated staff and 39% for students. High engagement was less common among classified staff (29%), community partners (24%), and families (19%). At the lower end of engagement, 3% of schools reported 0% engagement of community partners, and roughly one in five schools engaged community partners (38%) or family members (27%) at only a 1-24% rate.
 
 ```{=html}
-<div class='tableauPlaceholder' id='viz1770403407906' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Y3&#47;Y3_Engaging_Ed_Partners_2&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Y3_Engaging_Ed_Partners_2&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Y3&#47;Y3_Engaging_Ed_Partners_2&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1770403407906');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<div class='tableauPlaceholder' id='viz1790879435020' style='position: relative'><noscript><a href='#'><img alt='Stacked_Years ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Ed_Partners_AllYears&#47;Stacked_Years&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Engage_Ed_Partners_AllYears&#47;Stacked_Years' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Ed_Partners_AllYears&#47;Stacked_Years&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1790879435020');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1527px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
 ```
 
-::: hero-banner
-# Year 1-3 Trends
+## Snapshot of Year 4
+
+![](images/engaging-educational-partners/y4-snapshot.png){fig-align="center"}
+
+## Historically Marginalized Student Groups
+
+![](images/engaging-educational-partners/y4-marginalized-groups.png){fig-align="center"}
+
+**Engagement varies substantially across historically marginalized student groups:**
+
+In Year 4, schools reported the highest levels of engagement among socioeconomically disadvantaged students (54% of schools reporting 75–100% engagement) and racially marginalized students (44%). Engagement was more moderate among English learners (30%) and chronically absent students (26%). Foster youth and students experiencing homelessness were the least-engaged groups, with only 25% of schools reporting high engagement for either group. These groups also had the highest rates of no engagement (12% and 6%, respectively).
+
+Schools used a range of strategies to engage historically marginalized students. Surveys were the most frequently reported approach (45.5% of schools), followed by basic-needs supports, such as food, clothing, and transportation, reported by approximately one-quarter of schools. Schools also described individualized approaches, including home visits, case management, one-on-one check-ins, and liaisons, particularly for students experiencing homelessness, foster youth, and chronically absent students.
+
+APR data also reveals that individualized, relationship-based strategies are associated with higher reported engagement. Schools reporting higher engagement were more likely to describe using case management and empathy interviews than schools reporting low engagement. They were also three times less likely to describe their efforts as "not yet started" or "still developing." These findings suggest that individualized, relationship-based approaches, rather than simply offering more surveys or programs, may distinguish schools reporting deeper engagement.
+
+| Strategy theme | Schools (n) | \% of all schools | \% Low (1-24%) | \% Mid (25-49%) | \% Mid-high (50-74%) | \% High (75-100%) |
+|:----------|----------:|----------:|----------:|----------:|----------:|----------:|
+| Survey (any) | 1,075 | 45.5 | 42.3 | 42.0 | 52.4 | 47.5 |
+| Translation / bilingual / multilingual | 609 | 25.8 | 19.9 | 26.3 | 30.0 | 26.5 |
+| Basic needs support (food/clothing/hygiene) as engagement | 610 | 25.8 | 19.0 | 27.4 | 26.9 | 28.1 |
+| ELAC / DELAC | 446 | 18.9 | 17.4 | 18.1 | 23.8 | 17.4 |
+| Home visits | 422 | 17.9 | 15.0 | 17.5 | 17.8 | 20.6 |
+| Focus group(s) | 348 | 14.7 | 14.8 | 15.5 | 14.7 | 13.7 |
+| School Site Council | 338 | 14.3 | 17.4 | 13.8 | 18.4 | 9.7 |
+| MTSS / SST / COST team | 335 | 14.2 | 10.7 | 14.6 | 16.7 | 14.4 |
+| One-on-one / individual check-ins | 310 | 13.1 | 13.4 | 12.0 | 15.3 | 12.9 |
+| Student advisory / leadership group | 303 | 12.8 | 9.6 | 11.0 | 15.6 | 15.3 |
+| Transportation support | 220 | 9.3 | 8.7 | 7.2 | 10.7 | 11.6 |
+| Case management | 196 | 8.3 | 4.0 | 8.0 | 11.8 | 9.3 |
+| Restorative practices | 172 | 7.3 | 5.4 | 7.7 | 9.6 | 6.4 |
+| McKinney-Vento / Foster Youth liaison | 163 | 6.9 | 2.7 | 7.4 | 7.6 | 8.8 |
+| SART / SARB attendance review | 159 | 6.7 | 4.7 | 6.4 | 8.2 | 7.7 |
+| Empathy interview | 110 | 4.7 | 3.4 | 3.4 | 6.0 | 6.4 |
+| Needs and Assets Assessment (NAA) | 85 | 3.6 | 6.5 | 2.5 | 2.9 | 3.5 |
+| Affinity group (identity-based) | 77 | 3.3 | 1.3 | 4.3 | 3.6 | 3.0 |
+| Explicit barrier / not-yet-started language | 57 | 2.4 | 4.0 | 2.4 | 2.4 | 1.3 |
+
+: Strategies schools described for engaging historically marginalized groups, by school engagement level (Year 4 APR)
+
+## Engagement Over Time
+
+::: panel-tabset
+## Cohort 1
+
+![](images/engaging-educational-partners/y4-cohort-1-over-time.png){fig-align="center"}
+
+## Cohort 2
+
+![](images/engaging-educational-partners/y4-cohort-2-over-time.png){fig-align="center"}
 :::
-
-In each of the past three years, an increasing percentage of grantees reported very high engagement levels (75-100%) for each interest-holder group. The percentage of grantees that reported 0% engagement also decreased across interest-holder groups. (*Note:* due to measurement changes in Year 3 APR, the analysis and visualization have excluded Community Members).
-
-```{=html}
-<div class='tableauPlaceholder' id='viz1769935738367' style='position: relative'><noscript><a href='#'><img alt='Stacked_Years ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Ed_Partners_AllYears&#47;Stacked_Years&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Engage_Ed_Partners_AllYears&#47;Stacked_Years' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Ed_Partners_AllYears&#47;Stacked_Years&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1769935738367');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='1127px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-```
-
-## Year 1-3 Growth, Cohort 1
-
-Across Cohort 1 schools (Year 1 = 450 schools; Year 2 = 431 schools; Year 3 = 435 schools), we see steady increases in the percentage of grantees that reported engaging each group of interest-holders at a rate of 75-100% each year. Year 3 APR shows particularly enhanced engagement of community partners, students, family members, and certified staff since Year 1.
-
-```{=html}
-<div class='tableauPlaceholder' id='viz1770403913895' style='position: relative'><noscript><a href='#'><img alt='Stacked_Years ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Growth_High_Engagement&#47;Stacked_Years&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Engage_Growth_High_Engagement&#47;Stacked_Years' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;En&#47;Engage_Growth_High_Engagement&#47;Stacked_Years&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1770403913895');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-```
-
-::: hero-banner
-# Historically Marginalized Groups
-:::
-
-In Year 3, English Learners and socioeconomically disadvantaged students are the two most engaged marginalized groups, with 40% and 39% of grantees reporting very high engagement (75-100%). Use the "Cohort" filter to see Cohort 1 schools' deepened implementation and engagement across all historically marginalized groups.
-
-Qualitative findings suggest that grantees describe their approach to engaging historically marginalized students and families as relationship-based and service-driven. Across all groups, schools emphasize listening to families, maintaining ongoing communication, and providing concrete supports such as home visits, social work services, and academic or language interventions. While engagement strategies are largely embedded in school-wide systems, schools also tailor supports to specific groups: for example, a language academy run by English Learner (EL) specialists for ELs, and follow-up phone calls and attendance contracts for chronically absent students. Overall, engagement is framed as a process grounded in trust, responsiveness, and provision to supports.
-
-```{=html}
-<div class='tableauPlaceholder' id='viz1769935641870' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Y3&#47;Y3_Engaging_Marginalized&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Y3_Engaging_Marginalized&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Y3&#47;Y3_Engaging_Marginalized&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1769935641870');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-```

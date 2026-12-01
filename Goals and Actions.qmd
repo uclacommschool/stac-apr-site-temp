@@ -5,96 +5,30 @@ pagetitle: "Goals & Actions"
 
 ::: hero-banner
 # What goals are grantees prioritizing and how are they making progress in meeting these goals?
-
-## Overview of *Goals and Actions* in Year 3
 :::
+
+## Overview of *Goals and Actions* in Year 4
 
 This section of the APR documents how grantees translate community priorities into clear goals and aligned actions. The questions assess the coherence, intentionality, and feasibility of planned implementation strategies.
 
-As indicated in the CCSPP application and implementation process, schools are expected to prioritize the key topics, goals, and challenges identified in their Needs and Assets Assessment. As part of the APR, grantees were asked to submit their top three goals associated with their CCSPP implementation, in alignment with the California Community Schools Framework and the Whole Child and Family Supports Inventory.
+As part of CCSPP implementation, schools are expected to identify and prioritize key goals and challenges based on their Needs and Assets Assessment. These priorities should reflect the principles of the California Community Schools Framework and address the needs of students and families, including those captured in the Whole Child and Family Supports Inventory. In the APR, schools report their top three CCSPP goals, along with the actions they are taking to achieve them and the metrics used to assess progress.
 
 ## Goal Statements
 
-In Year 3, across Cohort 1-Cohort 3, there were a total of 5,254 school-specific goals submitted in total across 1,920 CCSPP site-level grantees. The top categories across all these goals are as follows (an example description of the goal, provided by grantees is incorporated):
+In Year 4, 2,461 CCSPP schools across Cohorts 1–4 reported a total of 7,122 school-specific goals. The most common goal categories were Family and Community Engagement (53%), Academic Achievement and Student Learning (40%), Attendance and Absenteeism Reduction (34%), and Social-Emotional Well-being and Mental Health (34%).
 
-**1. Social-Emotional Well-Being & Mental Health:**
+Each CCSPP school identified a diverse combination of priority areas across its top three CCSPP goals. Some of the most common combinations included goals focused on Family and Community Engagement alongside goals addressing Academic Achievement, School Climate, Absenteeism, Integrated Student Supports, and Parent Resources. Schools also demonstrated consistency in their priorities over time, with 85% of schools in Cohorts 1–3 focusing on at least one of the same goal areas for two consecutive years.
 
-Goal Example:
+## Goal Metrics
 
-> Provide consistent access to school-based mental health support through structured referral and service delivery systems.
-
-Goal Example:
-
-> Positive and Restorative School Climate Increase Student Social Emotional Learning (SEL) Wellness
-
-**2. Attendance & Absenteeism Reduction:**
-
-Goal Example:
-
-> Reduce chronic absenteeism through early detection systems, and monthly attendance-focused family workshops.
-
-**3. Family & Community Engagement:**
-
-Goal Example:
-
-> There will be a monthly engagement of each group (students, staff, families and community partners) that centers community school work.
-
-**4. Academic Achievement & Student Learning:**
-
-Goal Example:
-
-> Increase student academic achievement by strengthening tutoring and specialist intervention systems.
-
-**5. School Climate & Shared Leadership:**
-
-Goal Example:
-
-> Implement a positive and restorative school climate.
-
-**6. Community School Framework & Whole-School Implementation:**
-
-Goal Example:
-
-> To create community Schools Team that center the voices of students, families and community.
-
-**7. Integrated Student Supports:**
-
-Goal Example:
-
-> Fill gaps in integrated support services for students.
-
-::: hero-banner
-# Metrics of Success
-:::
-
-CCSPP sites were asked to share the metrics associated with each of their school-specific goals. The most common metric selected was “other locally developed metric” (30% of the schools chose this option). Other common metrics included chronic absenteeism rates, climate measures and proficiency scores.
-
-Within the category of “other” local measures, some common metrics were: service participation rates, socio-emotional learning surveys, school-developed surveys, family engagement, PBIS Tiered Fidelity Inventory scores, California State Seal of Civic Engagement, community partnerships growth, staff hiring and retention, among many others.
+CCSPP sites were asked to identify the metrics they use to assess progress toward each of their school-specific goals. School climate surveys and other locally determined measures were the most commonly reported metrics for two of the top goal areas: Family and Community Engagement and Social-Emotional Well-being. Locally determined measures were also used alongside other metrics to assess progress in Academic Achievement (18% of grantees) and Attendance (12% of grantees).
 
 ```{=html}
-<div class='tableauPlaceholder' id='viz1765594464595' style='position: relative'><noscript><a href='#'><img alt='Metrics ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Tr&#47;Trial_17654078315450&#47;Metrics&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Trial_17654078315450&#47;Metrics' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Tr&#47;Trial_17654078315450&#47;Metrics&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1765594464595');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<div class='tableauPlaceholder' id='viz1793115410227' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Go&#47;GoalsandActionsY4&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='GoalsandActionsY4&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Go&#47;GoalsandActionsY4&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1793115410227');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='827px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
 ```
 
-::: hero-banner
-# Actions
-:::
+Overall, the most commonly reported metrics for tracking progress toward CCSPP goals were school climate surveys (58% of schools), other locally determined measures (54%), and chronic absenteeism rates (52%).
 
-CCSPP sites also described the actions that they took to accomplish their goals. For those schools focused on improving student attendance and reducing chronic absenteeism, the top five actions that proved successful to advance this goal were:
+Schools reported a wide range of locally developed metrics, including participation and engagement in school events, activities, and collaborative leadership structures such as advisory councils; participation in and outcomes of mental health, counseling, and wellness services; student and family referrals to services; participation in expanded learning and enrichment opportunities; staff professional development; and student engagement and connectedness. Schools also used locally administered surveys and other forms of feedback to assess progress.
 
-1.  **Family outreach and communication:** Schools described actions such as creating work contracts with families and sharing attendance-related information through family and staff newsletters. Within a community schools approach, outreach is integrated with resource referral, family education, and trust-building to reduce chronic absenteeism.
-
-Example:
-
-> Community Schools Manager trained teachers on how to have effective attendance-related conversations during family conferences.
-
-2.  **Attendance monitoring and data tracking:** Schools described regularly reviewing attendance data, identifying trends, and responding early to patterns of chronic absenteeism. Schools use attendance teams and continuous improvement cycles to analyze data, adjust strategies, and coordinate outreach and interventions, often within community schools structures.
-
-Example:
-
-> We strengthened our data systems to better identify trends and track interventions across student groups.
-
-3.  **Mental health and social-emotional support:** Schools described addressing underlying social-emotional and mental health needs that impact attendance. Schools partner with local mental health agencies, provide on-campus counseling, and hire social workers to coordinate referrals. Professional development and trauma-informed practices support these efforts.
-
-Example:
-
-> Mental health services were provided to students and families to support social-emotional needs that contributed to frequent absences.
+These metrics capture both participation in school activities and services and changes in student experiences and outcomes. For example, grantees reported metrics such as *“Number of students participating in student panels and/or advisories”* and *“Percentage of students who show improvement in well-being based off of the Pediatric Symptom Checklist-35 (PSC-35) survey after being in mental health services.”*

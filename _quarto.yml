@@ -19,16 +19,25 @@ website:
         text: "Engaging Educational Partners"      
       - href: WCFSI.qmd
         text: "Whole-Child & Family Supports"
+      - text: "School Climate"
+        menu:
+         - href: school-climate/school-climate-reported-improvements.qmd
+           text: "Reported Improvements"
+         - href: school-climate/school-climate-understanding-improvements.qmd
+           text: "Understanding Improvements"
       - href: Goals and Actions.qmd
         text: "Goals & Actions"
-      - text: "Reflections"
-        menu:
-         - href: reflections/school-reflections.qmd
-           text: "Site"
-         - href: reflections/lea-reflections.qmd
-           text: "LEA"
+#      - text: "Reflections"
+#        menu:
+#         - href: reflections/school-reflections.qmd
+#           text: "Site"
+#         - href: reflections/lea-reflections.qmd
+#           text: "LEA"
       - href: system-level-analysis.qmd
         text: "System Supports & Coordination"
+    right:
+      - href: past-reports.qmd
+        text: "Past Reports"
 
   sidebar:
     - id: home-resources
@@ -45,6 +54,9 @@ format:
       - brand
     css: styles.css
     toc: false
+
+execute:
+  freeze: auto
 
 editor: visual
 

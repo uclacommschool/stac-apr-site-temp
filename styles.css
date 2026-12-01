@@ -272,3 +272,27 @@ main.content .column-margin h3,
 main.content .column-margin h4 {
   color: #000000;
 }
+
+/* Figure and table titles (Quarto captions): darker and semi-bold */
+main.content figcaption,
+main.content .quarto-float-caption {
+  color: #212529;
+  font-weight: 600;
+}
+
+/* Short note under a figure (e.g., Figure 1 on Understanding Improvements) */
+.fig-note {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.875rem;
+  color: #5F6973;
+  margin: -0.5rem 0 1.25rem;
+}
+
+/* Chart titles above figures (unnumbered), used on all report pages */
+.fig-caption {
+  font-size: 0.9rem;
+  color: #212529;
+  font-weight: 600;
+  margin: 4px 0 10px;
+}
